@@ -1,0 +1,3362 @@
+[
+  {
+    "word": "able",
+    "length": 4,
+    "meaning": "Easy to use.",
+    "phonetic": "/\u02c8e\u026a.bl\u0329/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for able."
+  },
+  {
+    "word": "acid",
+    "length": 4,
+    "meaning": "A sour substance.",
+    "phonetic": "/\u02c8\u00e6s.\u026ad/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for acid."
+  },
+  {
+    "word": "aged",
+    "length": 4,
+    "meaning": "To cause to grow old; to impart the characteristics of age to.",
+    "phonetic": "/e\u026ad\u0292d/",
+    "partOfSpeech": "verb",
+    "example": "Grief ages us."
+  },
+  {
+    "word": "also",
+    "length": 4,
+    "meaning": "(focus) In addition; besides; as well; further; too.",
+    "phonetic": "/\u02c8\u0254\u02d0l.s\u0259\u028a/",
+    "partOfSpeech": "adverb",
+    "example": "They had porridge for breakfast, and also toast."
+  },
+  {
+    "word": "area",
+    "length": 4,
+    "meaning": "A measure of the extent of a surface; it is measured in square units.",
+    "phonetic": "/\u02c8\u025b\u0259\u032f\u0279\u026a\u0259\u032f/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for area."
+  },
+  {
+    "word": "army",
+    "length": 4,
+    "meaning": "A large, highly organized military force, concerned mainly with ground (rather than air or naval) operations.",
+    "phonetic": "/\u02c8\u0251\u02d0.mi\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "The army was sent in to quell the uprising."
+  },
+  {
+    "word": "away",
+    "length": 4,
+    "meaning": "To depart; to go to another place.",
+    "phonetic": "/\u0259\u02c8we\u026a/",
+    "partOfSpeech": "verb",
+    "example": "At 9 o'clock sharp he awayed to bed."
+  },
+  {
+    "word": "baby",
+    "length": 4,
+    "meaning": "A very young human, particularly from birth to a couple of years old or until walking is fully mastered.",
+    "phonetic": "/\u02c8be\u026abi/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for baby."
+  },
+  {
+    "word": "back",
+    "length": 4,
+    "meaning": "The rear of the body, especially the part between the neck and the end of the spine and opposite the chest and belly.",
+    "phonetic": "/b\u00e6k/",
+    "partOfSpeech": "noun",
+    "example": "Could you please scratch my back?"
+  },
+  {
+    "word": "ball",
+    "length": 4,
+    "meaning": "A solid or hollow sphere, or roughly spherical mass.",
+    "phonetic": "/b\u0254\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "a ball of spittle; a fecal ball"
+  },
+  {
+    "word": "band",
+    "length": 4,
+    "meaning": "A strip of material used for strengthening or coupling.",
+    "phonetic": "/b\u00e6nd/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for band."
+  },
+  {
+    "word": "bank",
+    "length": 4,
+    "meaning": "An institution where one can place and borrow money and take care of financial affairs.",
+    "phonetic": "/b\u00e6\u014bk/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bank."
+  },
+  {
+    "word": "base",
+    "length": 4,
+    "meaning": "Something from which other things extend; a foundation.",
+    "phonetic": "/be\u026as/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for base."
+  },
+  {
+    "word": "bath",
+    "length": 4,
+    "meaning": "A tub or pool which is used for bathing: bathtub.",
+    "phonetic": "/b\u0250\u02d0\u03b8/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bath."
+  },
+  {
+    "word": "bear",
+    "length": 4,
+    "meaning": "A large omnivorous mammal, related to the dog and raccoon, having shaggy hair, a very small tail, and flat feet; a member of family Ursidae.",
+    "phonetic": "/b\u025b\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bear."
+  },
+  {
+    "word": "beat",
+    "length": 4,
+    "meaning": "A stroke; a blow.",
+    "phonetic": "/bi\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for beat."
+  },
+  {
+    "word": "been",
+    "length": 4,
+    "meaning": "A flying insect, of the clade Anthophila within the hymenopteran superfamily Apoidea, known for its organised societies (though only a minority have them), for collecting pollen and (in some species) producing wax and honey.",
+    "phonetic": "/bi\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for been."
+  },
+  {
+    "word": "beer",
+    "length": 4,
+    "meaning": "An alcoholic drink fermented from starch material, commonly barley malt, often with hops or some other substance to impart a bitter flavor.",
+    "phonetic": "/b\u025b\u0259/",
+    "partOfSpeech": "noun",
+    "example": "Beer is brewed all over the world."
+  },
+  {
+    "word": "bell",
+    "length": 4,
+    "meaning": "A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim, which resonates when struck.",
+    "phonetic": "/b\u025bl/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bell."
+  },
+  {
+    "word": "belt",
+    "length": 4,
+    "meaning": "A band worn around the waist to hold clothing to one's body (usually pants), hold weapons (such as a gun or sword), or serve as a decorative piece of clothing.",
+    "phonetic": "/b\u025blt/",
+    "partOfSpeech": "noun",
+    "example": "As part of the act, the fat clown's belt broke, causing his pants to fall down."
+  },
+  {
+    "word": "best",
+    "length": 4,
+    "meaning": "The supreme effort one can make, or has made.",
+    "phonetic": "/\u02c8b\u025bst/",
+    "partOfSpeech": "noun",
+    "example": "I did my best."
+  },
+  {
+    "word": "bill",
+    "length": 4,
+    "meaning": "Any of various bladed or pointed hand weapons, originally designating an Anglo-Saxon sword, and later a weapon of infantry, especially in the 14th and 15th centuries, commonly consisting of a broad, heavy, double-edged, hook-shaped blade, with a short pike at the back and another at the top, attached to the end of a long staff.",
+    "phonetic": "/b\u026al/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bill."
+  },
+  {
+    "word": "bird",
+    "length": 4,
+    "meaning": "A member of the class of animals Aves in the phylum Chordata, characterized by being warm-blooded, having feathers and wings usually capable of flight, and laying eggs.",
+    "phonetic": "/b\u025cd/",
+    "partOfSpeech": "noun",
+    "example": "Ducks and sparrows are birds."
+  },
+  {
+    "word": "blow",
+    "length": 4,
+    "meaning": "A strong wind.",
+    "phonetic": "/bl\u0259\u028a/",
+    "partOfSpeech": "noun",
+    "example": "We're having a bit of a blow this afternoon."
+  },
+  {
+    "word": "blue",
+    "length": 4,
+    "meaning": "The colour of the clear sky or the deep sea, between green and violet in the visible spectrum, and one of the primary additive colours for transmitted light; the colour obtained by subtracting red and green from white light using magenta and cyan filters; or any colour resembling this.",
+    "phonetic": "/blu\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for blue."
+  },
+  {
+    "word": "boat",
+    "length": 4,
+    "meaning": "A craft used for transportation of goods, fishing, racing, recreational cruising, or military use on or in the water, propelled by oars or outboard motor or inboard motor or by wind.",
+    "phonetic": "/b\u0259\u028at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for boat."
+  },
+  {
+    "word": "body",
+    "length": 4,
+    "meaning": "Physical frame.",
+    "phonetic": "/\u02c8b\u0252di/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for body."
+  },
+  {
+    "word": "bomb",
+    "length": 4,
+    "meaning": "An explosive device used or intended as a weapon.",
+    "phonetic": "/b\u0252m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bomb."
+  },
+  {
+    "word": "bond",
+    "length": 4,
+    "meaning": "Evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest when due, and repay the principal at maturity, as specified on the face of the bond certificate. The rights of the holder are specified in the bond indenture, which contains the legal terms and conditions under which the bond was issued. Bonds are available in two forms: registered bonds, and bearer bonds.",
+    "phonetic": "/b\u0252nd/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bond."
+  },
+  {
+    "word": "bone",
+    "length": 4,
+    "meaning": "A composite material consisting largely of calcium phosphate and collagen and making up the skeleton of most vertebrates.",
+    "phonetic": "/b\u0259\u0289n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bone."
+  },
+  {
+    "word": "book",
+    "length": 4,
+    "meaning": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+    "phonetic": "/bu\u02d0k/",
+    "partOfSpeech": "noun",
+    "example": "He was frustrated because he couldn't find anything about dinosaurs in the book."
+  },
+  {
+    "word": "boom",
+    "length": 4,
+    "meaning": "A low-pitched, resonant sound, such as of an explosion.",
+    "phonetic": "/bu\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "The boom of the surf."
+  },
+  {
+    "word": "born",
+    "length": 4,
+    "meaning": "To carry or convey, literally or figuratively.",
+    "phonetic": "/\u02c8b\u0254\u02d0n/",
+    "partOfSpeech": "verb",
+    "example": "Judging from the look on his face, he wasn't bearing good news."
+  },
+  {
+    "word": "boss",
+    "length": 4,
+    "meaning": "A person who oversees and directs the work of others; a supervisor.",
+    "phonetic": "/b\u0251s/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for boss."
+  },
+  {
+    "word": "both",
+    "length": 4,
+    "meaning": "Each of the two, or of the two kinds.",
+    "phonetic": "/b\u0259\u028a\u03b8/",
+    "partOfSpeech": "pronoun",
+    "example": "\"Did you want this one or that one?\" \u2014 \"Give me both.\""
+  },
+  {
+    "word": "bowl",
+    "length": 4,
+    "meaning": "A roughly hemispherical container used to hold, mix or present food, such as salad, fruit or soup, or other items.",
+    "phonetic": "/b\u0259\u028a\u026b/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bowl."
+  },
+  {
+    "word": "bulk",
+    "length": 4,
+    "meaning": "Size, specifically, volume.",
+    "phonetic": "/b\u028clk/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bulk."
+  },
+  {
+    "word": "burn",
+    "length": 4,
+    "meaning": "A physical injury caused by heat, cold, electricity, radiation or caustic chemicals.",
+    "phonetic": "/b\u025c\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "She had second-degree burns from falling in the bonfire."
+  },
+  {
+    "word": "bush",
+    "length": 4,
+    "meaning": "A woody plant distinguished from a tree by its multiple stems and lower height, being usually less than six metres tall; a horticultural rather than strictly botanical category.",
+    "phonetic": "/b\u028a\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bush."
+  },
+  {
+    "word": "busy",
+    "length": 4,
+    "meaning": "A police officer.",
+    "phonetic": "/\u02c8b\u026azi/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for busy."
+  },
+  {
+    "word": "call",
+    "length": 4,
+    "meaning": "A telephone conversation.",
+    "phonetic": "/k\u0254\u02d0\u026b/",
+    "partOfSpeech": "noun",
+    "example": "I received several calls today."
+  },
+  {
+    "word": "calm",
+    "length": 4,
+    "meaning": "(in a person) The state of being calm; peacefulness; absence of worry, anger, fear or other strong negative emotion.",
+    "phonetic": "/kam/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for calm."
+  },
+  {
+    "word": "camp",
+    "length": 4,
+    "meaning": "An outdoor place acting as temporary accommodation in tents or other temporary structures.",
+    "phonetic": "[k\u02b0\u025b\u0259mp]",
+    "partOfSpeech": "noun",
+    "example": "This is an example for camp."
+  },
+  {
+    "word": "card",
+    "length": 4,
+    "meaning": "A playing card.",
+    "phonetic": "/ka\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for card."
+  },
+  {
+    "word": "care",
+    "length": 4,
+    "meaning": "Grief, sorrow.",
+    "phonetic": "/k\u025b\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for care."
+  },
+  {
+    "word": "case",
+    "length": 4,
+    "meaning": "An actual event, situation, or fact.",
+    "phonetic": "/ke\u026as/",
+    "partOfSpeech": "noun",
+    "example": "For a change, in this case, he was telling the truth."
+  },
+  {
+    "word": "cash",
+    "length": 4,
+    "meaning": "Money in the form of notes/bills and coins, as opposed to cheques/checks or electronic transactions.",
+    "phonetic": "/k\u00e6\u0283/",
+    "partOfSpeech": "noun",
+    "example": "After you bounced those checks last time, they want to be paid in cash."
+  },
+  {
+    "word": "cast",
+    "length": 4,
+    "meaning": "An act of throwing.",
+    "phonetic": "/k\u00e6st/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cast."
+  },
+  {
+    "word": "cell",
+    "length": 4,
+    "meaning": "A single-room dwelling for a hermit.",
+    "phonetic": "/s\u025bl/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cell."
+  },
+  {
+    "word": "chat",
+    "length": 4,
+    "meaning": "Informal conversation.",
+    "phonetic": "/t\u0283\u00e6t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for chat."
+  },
+  {
+    "word": "chip",
+    "length": 4,
+    "meaning": "A small piece broken from a larger piece of solid material.",
+    "phonetic": "/t\u0283\u026ap/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for chip."
+  },
+  {
+    "word": "city",
+    "length": 4,
+    "meaning": "A large settlement, bigger than a town; sometimes with a specific legal definition, depending on the place.",
+    "phonetic": "/s\u026at\u026a/",
+    "partOfSpeech": "noun",
+    "example": "S\u00e3o Paulo is the largest city in South America."
+  },
+  {
+    "word": "club",
+    "length": 4,
+    "meaning": "An association of members joining together for some common purpose, especially sports or recreation.",
+    "phonetic": "/kl\u028cb/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for club."
+  },
+  {
+    "word": "coal",
+    "length": 4,
+    "meaning": "A black rock formed from prehistoric plant remains, composed largely of carbon and burned as a fuel.",
+    "phonetic": "/k\u0254\u028al/",
+    "partOfSpeech": "noun",
+    "example": "Put some coal on the fire."
+  },
+  {
+    "word": "coat",
+    "length": 4,
+    "meaning": "An outer garment covering the upper torso and arms.Wp",
+    "phonetic": "/k\u0259\u028at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for coat."
+  },
+  {
+    "word": "code",
+    "length": 4,
+    "meaning": "A short symbol, often with little relation to the item it represents.",
+    "phonetic": "/k\u0259\u028ad/",
+    "partOfSpeech": "noun",
+    "example": "This flavour of soup has been assigned the code WRT-9."
+  },
+  {
+    "word": "cold",
+    "length": 4,
+    "meaning": "(of a thing) Having a low temperature.",
+    "phonetic": "/k\u0254\u028ald/",
+    "partOfSpeech": "adjective",
+    "example": "A cold wind whistled through the trees."
+  },
+  {
+    "word": "come",
+    "length": 4,
+    "meaning": "Coming, arrival; approach.",
+    "phonetic": "/k\u028cm/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for come."
+  },
+  {
+    "word": "cook",
+    "length": 4,
+    "meaning": "A person who prepares food.",
+    "phonetic": "/ku\u02d0k/",
+    "partOfSpeech": "noun",
+    "example": "I'm a terrible cook, so I eat a lot of frozen dinners."
+  },
+  {
+    "word": "cool",
+    "length": 4,
+    "meaning": "A moderate or refreshing state of cold; moderate temperature of the air between hot and cold; coolness.",
+    "phonetic": "/ku\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "in the cool of the morning"
+  },
+  {
+    "word": "cop",
+    "length": 3,
+    "meaning": "A spider.",
+    "phonetic": "/k\u0252p/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cop."
+  },
+  {
+    "word": "copy",
+    "length": 4,
+    "meaning": "The result of copying; an identical duplicate of an original.",
+    "phonetic": "/\u02c8k\u0252pi/",
+    "partOfSpeech": "noun",
+    "example": "Please bring me the copies of those reports."
+  },
+  {
+    "word": "core",
+    "length": 4,
+    "meaning": "The central part of fruit, containing the kernels or seeds.",
+    "phonetic": "/k\u0254\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "the core of an apple or quince"
+  },
+  {
+    "word": "cost",
+    "length": 4,
+    "meaning": "To incur a charge of; to require payment of a (specified) price.",
+    "phonetic": "/\u02c8k\u0251st/",
+    "partOfSpeech": "verb",
+    "example": "It will cost you a lot of money to take a trip around the world."
+  },
+  {
+    "word": "crew",
+    "length": 4,
+    "meaning": "To make the shrill sound characteristic of a rooster; to make a sound in this manner, either in gaiety, joy, pleasure, or defiance.",
+    "phonetic": "/crew/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for crew."
+  },
+  {
+    "word": "crop",
+    "length": 4,
+    "meaning": "A plant, especially a cereal, grown to be harvested as food, livestock fodder or fuel or for any other economic purpose.",
+    "phonetic": "/k\u0279\u0252p/",
+    "partOfSpeech": "noun",
+    "example": "the farmer had lots of crops to sell at the market"
+  },
+  {
+    "word": "dark",
+    "length": 4,
+    "meaning": "Having an absolute or (more often) relative lack of light.",
+    "phonetic": "/d\u0251\u02d0k/",
+    "partOfSpeech": "adjective",
+    "example": "The room was too dark for reading."
+  },
+  {
+    "word": "data",
+    "length": 4,
+    "meaning": "(plural: data) A measurement of something on a scale understood by both the recorder (a person or device) and the reader (another person or device). The scale is arbitrarily defined, such as from 1 to 10 by ones, 1 to 100 by 0.1, or simply true or false, on or off, yes, no, or maybe, etc.",
+    "phonetic": "/\u02c8daet\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for data."
+  },
+  {
+    "word": "date",
+    "length": 4,
+    "meaning": "The fruit of the date palm, Phoenix dactylifera, somewhat in the shape of an olive, containing a soft, sweet pulp and enclosing a hard kernel.",
+    "phonetic": "/de\u026at/",
+    "partOfSpeech": "noun",
+    "example": "We made a nice cake from dates."
+  },
+  {
+    "word": "dawn",
+    "length": 4,
+    "meaning": "The morning twilight period immediately before sunrise.",
+    "phonetic": "/do\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dawn."
+  },
+  {
+    "word": "days",
+    "length": 4,
+    "meaning": "Any period of 24 hours.",
+    "phonetic": "/\u02c8de\u026az/",
+    "partOfSpeech": "noun",
+    "example": "I've been here for two days and a bit."
+  },
+  {
+    "word": "dead",
+    "length": 4,
+    "meaning": "(with \"the\", a demonstrative, or a possessive) Those who have died.",
+    "phonetic": "/di\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "Have respect for the dead."
+  },
+  {
+    "word": "deal",
+    "length": 4,
+    "meaning": "A division, a portion, a share.",
+    "phonetic": "/di\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "We gave three deals of grain in tribute to the king."
+  },
+  {
+    "word": "dear",
+    "length": 4,
+    "meaning": "A very kind, loving person.",
+    "phonetic": "/di\u02d0\u0279/",
+    "partOfSpeech": "noun",
+    "example": "My cousin is such a dear, always drawing me pictures."
+  },
+  {
+    "word": "debt",
+    "length": 4,
+    "meaning": "An action, state of mind, or object one has an obligation to perform for another, adopt toward another, or give to another.",
+    "phonetic": "/d\u025bt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for debt."
+  },
+  {
+    "word": "deep",
+    "length": 4,
+    "meaning": "(with \"the\") The deep part of a lake, sea, etc.",
+    "phonetic": "/di\u02d0p/",
+    "partOfSpeech": "noun",
+    "example": "creatures of the deep"
+  },
+  {
+    "word": "deer",
+    "length": 4,
+    "meaning": "A ruminant mammal with antlers and hooves of the family Cervidae, or one of several similar animals from related families of the order Artiodactyla",
+    "phonetic": "/di\u02d0\u0279/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for deer."
+  },
+  {
+    "word": "desk",
+    "length": 4,
+    "meaning": "A table, frame, or case, in past centuries usually with a sloping top but now usually with a flat top, for the use of writers and readers. It often has a drawer or repository underneath.",
+    "phonetic": "/d\u025bsk/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for desk."
+  },
+  {
+    "word": "dial",
+    "length": 4,
+    "meaning": "A graduated, circular scale over which a needle moves to show a measurement (such as speed).",
+    "phonetic": "/\u02c8da\u026a\u0259\u026b/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dial."
+  },
+  {
+    "word": "diet",
+    "length": 4,
+    "meaning": "The food and beverage a person or animal consumes.",
+    "phonetic": "/\u02c8da\u026a\u0259t/",
+    "partOfSpeech": "noun",
+    "example": "The diet of the Giant Panda consists mainly of bamboo."
+  },
+  {
+    "word": "disc",
+    "length": 4,
+    "meaning": "A thin, flat, circular plate or similar object.",
+    "phonetic": "/d\u026ask/",
+    "partOfSpeech": "noun",
+    "example": "A coin is a disc of metal."
+  },
+  {
+    "word": "disk",
+    "length": 4,
+    "meaning": "A thin, flat, circular plate or similar object.",
+    "phonetic": "/d\u026ask/",
+    "partOfSpeech": "noun",
+    "example": "A coin is a disk of metal."
+  },
+  {
+    "word": "does",
+    "length": 4,
+    "meaning": "(auxiliary) A syntactic marker.",
+    "phonetic": "/does/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for does."
+  },
+  {
+    "word": "done",
+    "length": 4,
+    "meaning": "(auxiliary) A syntactic marker.",
+    "phonetic": "/d\u028cn/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for done."
+  },
+  {
+    "word": "door",
+    "length": 4,
+    "meaning": "A portal of entry into a building, room, or vehicle, consisting of a rigid plane movable on a hinge. Doors are frequently made of wood or metal. May have a handle to help open and close, a latch to hold the door closed and a lock that ensures the door cannot be opened without the key.",
+    "phonetic": "/d\u0254\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "I knocked on the vice president's door"
+  },
+  {
+    "word": "dose",
+    "length": 4,
+    "meaning": "A common 4-letter word.",
+    "phonetic": "/dose/",
+    "partOfSpeech": "noun",
+    "example": "The word is dose."
+  },
+  {
+    "word": "down",
+    "length": 4,
+    "meaning": "A negative aspect; a downer.",
+    "phonetic": "/da\u028an/",
+    "partOfSpeech": "noun",
+    "example": "I love almost everything about my job. The only down is that I can't take Saturdays off."
+  },
+  {
+    "word": "draw",
+    "length": 4,
+    "meaning": "The result of a contest that neither side has won; a tie.",
+    "phonetic": "/d\u0279\u0254\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "The game ended in a draw."
+  },
+  {
+    "word": "drop",
+    "length": 4,
+    "meaning": "A small quantity of liquid, just large enough to hold its own round shape via surface tension, especially one that falls from a source of liquid.",
+    "phonetic": "/d\u0279\u0252p/",
+    "partOfSpeech": "noun",
+    "example": "Put three drops of oil into the mixture."
+  },
+  {
+    "word": "dual",
+    "length": 4,
+    "meaning": "Of an item that is one of a pair, the other item in the pair.",
+    "phonetic": "/\u02c8dju\u02d0.\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dual."
+  },
+  {
+    "word": "duke",
+    "length": 4,
+    "meaning": "The male ruler of a duchy (female equivalent: duchess).",
+    "phonetic": "/dju\u02d0k/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for duke."
+  },
+  {
+    "word": "dust",
+    "length": 4,
+    "meaning": "Fine particles",
+    "phonetic": "/d\u028cst/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dust."
+  },
+  {
+    "word": "duty",
+    "length": 4,
+    "meaning": "That which one is morally or legally obligated to do.",
+    "phonetic": "/\u02c8dju\u02d0ti/",
+    "partOfSpeech": "noun",
+    "example": "We don't have a duty to keep you here."
+  },
+  {
+    "word": "each",
+    "length": 4,
+    "meaning": "(operations) An individual item: the least quantitative unit in a grouping.",
+    "phonetic": "/i\u02d0t\u0361\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for each."
+  },
+  {
+    "word": "earn",
+    "length": 4,
+    "meaning": "To gain (success, reward, recognition) through applied effort or work.",
+    "phonetic": "/\u025c\u02d0n/",
+    "partOfSpeech": "verb",
+    "example": "You can have the s'mores: you earned them, clearing the walkway of snow so well."
+  },
+  {
+    "word": "ease",
+    "length": 4,
+    "meaning": "Ability, the means to do something, particularly:",
+    "phonetic": "/i\u02d0z/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for ease."
+  },
+  {
+    "word": "east",
+    "length": 4,
+    "meaning": "One of the four principal compass points, specifically 90\u00b0, conventionally directed to the right on maps; the direction of the rising sun at an equinox. Abbreviated as E.",
+    "phonetic": "/i\u02d0st/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for east."
+  },
+  {
+    "word": "easy",
+    "length": 4,
+    "meaning": "Something that is easy",
+    "phonetic": "/\u02c8i\u02d0zi/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for easy."
+  },
+  {
+    "word": "edge",
+    "length": 4,
+    "meaning": "The boundary line of a surface.",
+    "phonetic": "/\u025bd\u0292/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for edge."
+  },
+  {
+    "word": "else",
+    "length": 4,
+    "meaning": "(used only with indefinite or interrogative pronouns) Other; in addition to previously mentioned items.",
+    "phonetic": "/\u025bls/",
+    "partOfSpeech": "adjective",
+    "example": "The instructor is busy. Can anyone else help me?"
+  },
+  {
+    "word": "even",
+    "length": 4,
+    "meaning": "(diminutive) An even number.",
+    "phonetic": "/\u02c8i\u02d0v\u0259n/",
+    "partOfSpeech": "noun",
+    "example": "So let's see. There are two evens here and three odds."
+  },
+  {
+    "word": "ever",
+    "length": 4,
+    "meaning": "Occurring at any time, occurring even but once during a timespan.",
+    "phonetic": "/\u02c8\u025bv\u0259/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for ever."
+  },
+  {
+    "word": "evil",
+    "length": 4,
+    "meaning": "Moral badness; wickedness; malevolence; the forces or behaviors that are the opposite or enemy of good.",
+    "phonetic": "/\u02c8iv\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "Evil lacks spirituality, hence its need for mind control."
+  },
+  {
+    "word": "exit",
+    "length": 4,
+    "meaning": "An act of going out or going away, or leaving; a departure.",
+    "phonetic": "/\u02c8\u025bks\u026at/",
+    "partOfSpeech": "noun",
+    "example": "He made his exit at the opportune time."
+  },
+  {
+    "word": "face",
+    "length": 4,
+    "meaning": "The front part of the head of a human or other animal, featuring the eyes, nose and mouth, and the surrounding area.",
+    "phonetic": "/fe\u026as/",
+    "partOfSpeech": "noun",
+    "example": "That girl has a pretty face."
+  },
+  {
+    "word": "fact",
+    "length": 4,
+    "meaning": "Something actual as opposed to invented.",
+    "phonetic": "/f\u00e6kt/",
+    "partOfSpeech": "noun",
+    "example": "In this story, the Gettysburg Address is a fact, but the rest is fiction."
+  },
+  {
+    "word": "fail",
+    "length": 4,
+    "meaning": "Poor quality; substandard workmanship.",
+    "phonetic": "/fe\u026al/",
+    "partOfSpeech": "noun",
+    "example": "The project was full of fail."
+  },
+  {
+    "word": "fair",
+    "length": 4,
+    "meaning": "Something which is fair (in various senses of the adjective).",
+    "phonetic": "/fe\u02d0(\u0259)/",
+    "partOfSpeech": "noun",
+    "example": "When will we learn to distinguish between the fair and the foul?"
+  },
+  {
+    "word": "fall",
+    "length": 4,
+    "meaning": "The act of moving to a lower position under the effect of gravity.",
+    "phonetic": "/f\u0254\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fall."
+  },
+  {
+    "word": "farm",
+    "length": 4,
+    "meaning": "A place where agricultural and similar activities take place, especially the growing of crops or the raising of livestock.",
+    "phonetic": "/f\u0251\u02d0\u0279m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for farm."
+  },
+  {
+    "word": "fast",
+    "length": 4,
+    "meaning": "A train that calls at only some stations it passes between its origin and destination, typically just the principal stations",
+    "phonetic": "/f\u0251\u02d0st/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fast."
+  },
+  {
+    "word": "fate",
+    "length": 4,
+    "meaning": "The presumed cause, force, principle, or divine will that predetermines events.",
+    "phonetic": "/fe\u026at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fate."
+  },
+  {
+    "word": "fear",
+    "length": 4,
+    "meaning": "A strong, uncontrollable, unpleasant emotion or feeling caused by actual or perceived danger or threat.",
+    "phonetic": "/f\u026a\u0259/",
+    "partOfSpeech": "noun",
+    "example": "He was struck by fear on seeing the snake."
+  },
+  {
+    "word": "feed",
+    "length": 4,
+    "meaning": "Food given to (especially herbivorous) animals.",
+    "phonetic": "/\u02c8fi\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "They sell feed, riding helmets, and everything else for horses."
+  },
+  {
+    "word": "feel",
+    "length": 4,
+    "meaning": "A quality of an object experienced by touch.",
+    "phonetic": "/fi\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "Bark has a rough feel."
+  },
+  {
+    "word": "feet",
+    "length": 4,
+    "meaning": "A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.",
+    "phonetic": "/fi\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "A spider has eight feet."
+  },
+  {
+    "word": "fell",
+    "length": 4,
+    "meaning": "A cutting-down of timber.",
+    "phonetic": "/f\u025bl/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fell."
+  },
+  {
+    "word": "felt",
+    "length": 4,
+    "meaning": "A cloth or stuff made of matted fibres of wool, or wool and fur, fulled or wrought into a compact substance by rolling and pressure, with lees or size, without spinning or weaving.",
+    "phonetic": "/f\u025blt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for felt."
+  },
+  {
+    "word": "file",
+    "length": 4,
+    "meaning": "A collection of papers collated and archived together.",
+    "phonetic": "/fa\u026al/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for file."
+  },
+  {
+    "word": "fill",
+    "length": 4,
+    "meaning": "To occupy fully, to take up all of.",
+    "phonetic": "/f\u026al/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for fill."
+  },
+  {
+    "word": "film",
+    "length": 4,
+    "meaning": "A thin layer of some substance; a pellicle; a membranous covering, causing opacity.",
+    "phonetic": "[\u02c8f\u026alm\u0329]",
+    "partOfSpeech": "noun",
+    "example": "a clear plastic film for wrapping food"
+  },
+  {
+    "word": "find",
+    "length": 4,
+    "meaning": "Anything that is found (usually valuable), as objects on an archeological site or a person with talent.",
+    "phonetic": "/fa\u026and/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for find."
+  },
+  {
+    "word": "fine",
+    "length": 4,
+    "meaning": "Fine champagne; French brandy.",
+    "phonetic": "/f\u00e6\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fine."
+  },
+  {
+    "word": "fire",
+    "length": 4,
+    "meaning": "A (usually self-sustaining) chemical reaction involving the bonding of oxygen with carbon or other fuel, with the production of heat and the presence of flame or smouldering.",
+    "phonetic": "/\u02c8f\u0251e\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fire."
+  },
+  {
+    "word": "firm",
+    "length": 4,
+    "meaning": "A business partnership; the name under which it trades.",
+    "phonetic": "/f\u025c\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for firm."
+  },
+  {
+    "word": "fish",
+    "length": 4,
+    "meaning": "A cold-blooded vertebrate animal that lives in water, moving with the help of fins and breathing with gills.",
+    "phonetic": "/f\u026a\u0283/",
+    "partOfSpeech": "noun",
+    "example": "Salmon is a fish."
+  },
+  {
+    "word": "five",
+    "length": 4,
+    "meaning": "The digit/figure 5.",
+    "phonetic": "/f\u0251ev/",
+    "partOfSpeech": "noun",
+    "example": "He wrote a five followed by four zeroes."
+  },
+  {
+    "word": "flat",
+    "length": 4,
+    "meaning": "An area of level ground.",
+    "phonetic": "/fl\u00e6t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for flat."
+  },
+  {
+    "word": "flow",
+    "length": 4,
+    "meaning": "A movement in people or things with a particular way in large numbers or amounts",
+    "phonetic": "/fl\u0259\u028a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for flow."
+  },
+  {
+    "word": "food",
+    "length": 4,
+    "meaning": "Any solid substance that can be consumed by living organisms, especially by eating, in order to sustain life.",
+    "phonetic": "/fu\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "The innkeeper brought them food and drink."
+  },
+  {
+    "word": "foot",
+    "length": 4,
+    "meaning": "A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the terminal part of the leg.",
+    "phonetic": "[f\u028at\u031a]",
+    "partOfSpeech": "noun",
+    "example": "A spider has eight feet."
+  },
+  {
+    "word": "ford",
+    "length": 4,
+    "meaning": "A location where a stream is shallow and the bottom has good footing, making it possible to cross from one side to the other with no bridge, by walking, riding, or driving through the water; a crossing.",
+    "phonetic": "/f\u0254\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for ford."
+  },
+  {
+    "word": "form",
+    "length": 4,
+    "meaning": "(heading, physical) To do with shape.",
+    "phonetic": "/f\u0254\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for form."
+  },
+  {
+    "word": "fort",
+    "length": 4,
+    "meaning": "A fortified defensive structure stationed with troops.",
+    "phonetic": "/f\u0254\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fort."
+  },
+  {
+    "word": "four",
+    "length": 4,
+    "meaning": "The digit or figure 4; an occurrence thereof.",
+    "phonetic": "/fo\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for four."
+  },
+  {
+    "word": "free",
+    "length": 4,
+    "meaning": "Free transfer",
+    "phonetic": "/f\u0279i\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for free."
+  },
+  {
+    "word": "from",
+    "length": 4,
+    "meaning": "Used to indicate source or provenance.",
+    "phonetic": "/f\u0279\u0252m/",
+    "partOfSpeech": "preposition",
+    "example": "I got a letter from my brother."
+  },
+  {
+    "word": "fuel",
+    "length": 4,
+    "meaning": "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+    "phonetic": "/\u02c8fju\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fuel."
+  },
+  {
+    "word": "full",
+    "length": 4,
+    "meaning": "Containing the maximum possible amount that can fit in the space available.",
+    "phonetic": "/f\u028al/",
+    "partOfSpeech": "adjective",
+    "example": "The jugs were full to the point of overflowing."
+  },
+  {
+    "word": "fund",
+    "length": 4,
+    "meaning": "A sum or source of money.",
+    "phonetic": "/\u02c8f\u028cnd/",
+    "partOfSpeech": "noun",
+    "example": "a fund for the maintenance of underprivileged students"
+  },
+  {
+    "word": "gain",
+    "length": 4,
+    "meaning": "The act of gaining; acquisition.",
+    "phonetic": "/\u0261e\u026an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gain."
+  },
+  {
+    "word": "game",
+    "length": 4,
+    "meaning": "A playful or competitive activity.",
+    "phonetic": "/\u0261e\u026am/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for game."
+  },
+  {
+    "word": "gate",
+    "length": 4,
+    "meaning": "A doorlike structure outside a house.",
+    "phonetic": "/\u0261e\u026at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gate."
+  },
+  {
+    "word": "gave",
+    "length": 4,
+    "meaning": "(ditransitive) To move, shift, provide something abstract or concrete to someone or something or somewhere.",
+    "phonetic": "/\u0261e\u026av/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for gave."
+  },
+  {
+    "word": "gear",
+    "length": 4,
+    "meaning": "Equipment or paraphernalia, especially that used for an athletic endeavor.",
+    "phonetic": "/\u0261\u026a\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gear."
+  },
+  {
+    "word": "gene",
+    "length": 4,
+    "meaning": "A theoretical unit of heredity of living organisms; a gene may take several values and in principle predetermines a precise trait of an organism's form (phenotype), such as hair color.",
+    "phonetic": "/d\u0292i\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gene."
+  },
+  {
+    "word": "gift",
+    "length": 4,
+    "meaning": "Something given to another voluntarily, without charge.",
+    "phonetic": "/\u0261\u026aft/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gift."
+  },
+  {
+    "word": "girl",
+    "length": 4,
+    "meaning": "A female child, adolescent, or a young woman.",
+    "phonetic": "/\u0261\u0275\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for girl."
+  },
+  {
+    "word": "give",
+    "length": 4,
+    "meaning": "The amount of bending that something undergoes when a force is applied to it; a tendency to yield under pressure; resilence.",
+    "phonetic": "/\u0261\u026av/",
+    "partOfSpeech": "noun",
+    "example": "There is no give in his dogmatic religious beliefs."
+  },
+  {
+    "word": "glad",
+    "length": 4,
+    "meaning": "To make glad",
+    "phonetic": "/\u0261l\u00e6d/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for glad."
+  },
+  {
+    "word": "goal",
+    "length": 4,
+    "meaning": "A result that one is attempting to achieve.",
+    "phonetic": "/\u0261\u0252\u028al/",
+    "partOfSpeech": "noun",
+    "example": "My lifelong goal is to get into a Hollywood movie."
+  },
+  {
+    "word": "goes",
+    "length": 4,
+    "meaning": "The act of going.",
+    "phonetic": "/\u0261\u0259\u028az/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for goes."
+  },
+  {
+    "word": "gold",
+    "length": 4,
+    "meaning": "A heavy yellow elemental metal of great value, with atomic number 79 and symbol Au.",
+    "phonetic": "/\u0261\u0252\u028ald/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gold."
+  },
+  {
+    "word": "golf",
+    "length": 4,
+    "meaning": "A ball game played by individuals competing against one another in which the object is to hit a ball into each of a series of (usually 18 or nine) holes in the minimum number of strokes.",
+    "phonetic": "/\u0261\u0252lf/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for golf."
+  },
+  {
+    "word": "good",
+    "length": 4,
+    "meaning": "(of people)",
+    "phonetic": "/\u0261\u028a(d)/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for good."
+  },
+  {
+    "word": "gray",
+    "length": 4,
+    "meaning": "An achromatic colour intermediate between black and white.",
+    "phonetic": "/\u0261\u0279e\u026a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gray."
+  },
+  {
+    "word": "grew",
+    "length": 4,
+    "meaning": "To become larger, to increase in magnitude.",
+    "phonetic": "/\u0261\u0279u\u02d0/",
+    "partOfSpeech": "verb",
+    "example": "Children grow quickly."
+  },
+  {
+    "word": "grey",
+    "length": 4,
+    "meaning": "Having a color.",
+    "phonetic": "/\u0261\u0279e\u026a/",
+    "partOfSpeech": "adjective",
+    "example": "Wash colored items separately from whites and darks to prevent the colors from bleeding."
+  },
+  {
+    "word": "grow",
+    "length": 4,
+    "meaning": "To become larger, to increase in magnitude.",
+    "phonetic": "/\u0261\u0279\u0259\u028a/",
+    "partOfSpeech": "verb",
+    "example": "Children grow quickly."
+  },
+  {
+    "word": "gulf",
+    "length": 4,
+    "meaning": "A hollow place in the earth; an abyss; a deep chasm or basin.",
+    "phonetic": "/\u0261\u028clf/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gulf."
+  },
+  {
+    "word": "hair",
+    "length": 4,
+    "meaning": "A pigmented filament of keratin which grows from a follicle on the skin of humans and other mammals.",
+    "phonetic": "/he\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for hair."
+  },
+  {
+    "word": "half",
+    "length": 4,
+    "meaning": "One of two usually roughly equal parts into which anything may be divided, or considered as divided.",
+    "phonetic": "/h\u0251\u02d0f/",
+    "partOfSpeech": "noun",
+    "example": "I ate the slightly smaller half of the apple."
+  },
+  {
+    "word": "hall",
+    "length": 4,
+    "meaning": "A corridor; a hallway.",
+    "phonetic": "/h\u0254\u02d0l/",
+    "partOfSpeech": "noun",
+    "example": "The drinking fountain was out in the hall."
+  },
+  {
+    "word": "hand",
+    "length": 4,
+    "meaning": "The part of the forelimb below the forearm or wrist in a human, and the corresponding part in many other animals.",
+    "phonetic": "/h\u00e6nd/",
+    "partOfSpeech": "noun",
+    "example": "Her hands are really strong."
+  },
+  {
+    "word": "hang",
+    "length": 4,
+    "meaning": "The way in which something hangs.",
+    "phonetic": "[he\u026a\u014b]",
+    "partOfSpeech": "noun",
+    "example": "This skirt has a nice hang."
+  },
+  {
+    "word": "hard",
+    "length": 4,
+    "meaning": "A firm or paved beach or slope convenient for hauling vessels out of the water.",
+    "phonetic": "/h\u0251\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for hard."
+  },
+  {
+    "word": "harm",
+    "length": 4,
+    "meaning": "Physical injury; hurt; damage",
+    "phonetic": "/h\u0251\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "No harm came to my possessions."
+  },
+  {
+    "word": "hate",
+    "length": 4,
+    "meaning": "An object of hatred.",
+    "phonetic": "/he\u026at/",
+    "partOfSpeech": "noun",
+    "example": "One of my pet hates is traffic wardens."
+  },
+  {
+    "word": "have",
+    "length": 4,
+    "meaning": "A wealthy or privileged person.",
+    "phonetic": "/have/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for have."
+  },
+  {
+    "word": "head",
+    "length": 4,
+    "meaning": "The part of the body of an animal or human which contains the brain, mouth and main sense organs.",
+    "phonetic": "/h\u025bd/",
+    "partOfSpeech": "noun",
+    "example": "Be careful when you pet that dog on the head; it may bite."
+  },
+  {
+    "word": "hear",
+    "length": 4,
+    "meaning": "(stative) To perceive sounds through the ear.",
+    "phonetic": "/h\u026a\u0259(\u0279)/",
+    "partOfSpeech": "verb",
+    "example": "I was deaf, and now I can hear."
+  },
+  {
+    "word": "heat",
+    "length": 4,
+    "meaning": "Thermal energy.",
+    "phonetic": "/hit/",
+    "partOfSpeech": "noun",
+    "example": "This furnace puts out 5000 BTUs of heat.\u00a0\u00a0 That engine is really throwing off some heat.\u00a0\u00a0 Removal of heat from the liquid caused it to turn into a solid."
+  },
+  {
+    "word": "held",
+    "length": 4,
+    "meaning": "To grasp or grip.",
+    "phonetic": "/\u02c8h\u025bld/",
+    "partOfSpeech": "verb",
+    "example": "Hold the pencil like this."
+  },
+  {
+    "word": "hell",
+    "length": 4,
+    "meaning": "A common 4-letter word.",
+    "phonetic": "/hell/",
+    "partOfSpeech": "noun",
+    "example": "The word is hell."
+  },
+  {
+    "word": "help",
+    "length": 4,
+    "meaning": "Action given to provide assistance; aid.",
+    "phonetic": "/h\u025blp/",
+    "partOfSpeech": "noun",
+    "example": "I need some help with my homework."
+  },
+  {
+    "word": "here",
+    "length": 4,
+    "meaning": "(abstract) This place; this location.",
+    "phonetic": "/hi\u02d0\u0279/",
+    "partOfSpeech": "noun",
+    "example": "An Alzheimer patient's here may in his mind be anywhere he called home in the time he presently re-lives."
+  },
+  {
+    "word": "hero",
+    "length": 4,
+    "meaning": "Somebody who possesses great bravery and carries out extraordinary or noble deeds.",
+    "phonetic": "/\u02c8h\u025b\u0279.o\u028a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for hero."
+  },
+  {
+    "word": "high",
+    "length": 4,
+    "meaning": "A high point or position, literally or figuratively; an elevated place; a superior region; a height; the sky; heaven.",
+    "phonetic": "/ha\u026a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for high."
+  },
+  {
+    "word": "hill",
+    "length": 4,
+    "meaning": "An elevated location smaller than a mountain.",
+    "phonetic": "/h\u026al/",
+    "partOfSpeech": "noun",
+    "example": "The park is sheltered from the wind by a hill to the east."
+  },
+  {
+    "word": "hire",
+    "length": 4,
+    "meaning": "Payment for the temporary use of something.",
+    "phonetic": "/ha\u026a\u0259/",
+    "partOfSpeech": "noun",
+    "example": "The sign offered pedalos on hire."
+  },
+  {
+    "word": "hold",
+    "length": 4,
+    "meaning": "A grasp or grip.",
+    "phonetic": "/h\u0259\u028ald/",
+    "partOfSpeech": "noun",
+    "example": "Keep a firm hold on the handlebars."
+  },
+  {
+    "word": "hole",
+    "length": 4,
+    "meaning": "A hollow place or cavity; an excavation; a pit; an opening in or through a solid body, a fabric, etc.; a perforation; a rent; a fissure.",
+    "phonetic": "/h\u0259\u028al/",
+    "partOfSpeech": "noun",
+    "example": "There\u2019s a hole in my shoe.\u2003 Her stocking has a hole in it."
+  },
+  {
+    "word": "holy",
+    "length": 4,
+    "meaning": "A thing that is extremely holy; used almost exclusively in Holy of Holies.",
+    "phonetic": "/\u02c8h\u0259\u028ali/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for holy."
+  },
+  {
+    "word": "home",
+    "length": 4,
+    "meaning": "A dwelling.",
+    "phonetic": "/(h)\u0259\u028am/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for home."
+  },
+  {
+    "word": "hope",
+    "length": 4,
+    "meaning": "To want something to happen, with a sense of expectation that it might.",
+    "phonetic": "/h\u0259\u028ap/",
+    "partOfSpeech": "verb",
+    "example": "I am still hoping that all will turn out well."
+  },
+  {
+    "word": "host",
+    "length": 4,
+    "meaning": "One which receives or entertains a guest, socially, commercially, or officially.",
+    "phonetic": "/h\u0259\u028ast/",
+    "partOfSpeech": "noun",
+    "example": "A good host is always considerate of the guest\u2019s needs."
+  },
+  {
+    "word": "hour",
+    "length": 4,
+    "meaning": "A time period of sixty minutes; one twenty-fourth of a day.",
+    "phonetic": "/\u02c8a\u028a\u025a/",
+    "partOfSpeech": "noun",
+    "example": "I spent an hour at lunch."
+  },
+  {
+    "word": "huge",
+    "length": 4,
+    "meaning": "Very large.",
+    "phonetic": "[h\u028aud\u0292]",
+    "partOfSpeech": "adjective",
+    "example": "The castle was huge."
+  },
+  {
+    "word": "hung",
+    "length": 4,
+    "meaning": "To be or remain suspended.",
+    "phonetic": "/\u02c8h\u028c\u014b/",
+    "partOfSpeech": "verb",
+    "example": "The lights hung from the ceiling."
+  },
+  {
+    "word": "hunt",
+    "length": 4,
+    "meaning": "The act of hunting.",
+    "phonetic": "/h\u028cnt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for hunt."
+  },
+  {
+    "word": "hurt",
+    "length": 4,
+    "meaning": "An emotional or psychological humiliation or bad experience.",
+    "phonetic": "/h\u025c\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "how to overcome old hurts of the past"
+  },
+  {
+    "word": "idea",
+    "length": 4,
+    "meaning": "An abstract archetype of a given thing, compared to which real-life examples are seen as imperfect approximations; pure essence, as opposed to actual examples.",
+    "phonetic": "/\u0251e\u02c8di\u0259\u032f/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for idea."
+  },
+  {
+    "word": "inch",
+    "length": 4,
+    "meaning": "A unit of length equal to one twelfth of a foot, or exactly 2.54 centimetres.",
+    "phonetic": "/\u026ant\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for inch."
+  },
+  {
+    "word": "into",
+    "length": 4,
+    "meaning": "To or towards the inside of.",
+    "phonetic": "/\u02c8\u026an.tu\u02d0/",
+    "partOfSpeech": "preposition",
+    "example": "Mary danced into the house."
+  },
+  {
+    "word": "iron",
+    "length": 4,
+    "meaning": "A common, inexpensive metal, silvery grey when untarnished, that rusts, is attracted by magnets, and is used in making steel.",
+    "phonetic": "/\u02c8a\u026a\u0259n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for iron."
+  },
+  {
+    "word": "item",
+    "length": 4,
+    "meaning": "A distinct physical object.",
+    "phonetic": "[\u02c8a\u026a\u032f\u027em\u0329]",
+    "partOfSpeech": "noun",
+    "example": "Tweezers are great for manipulating small items."
+  },
+  {
+    "word": "jack",
+    "length": 4,
+    "meaning": "A coarse mediaeval coat of defence, especially one made of leather.",
+    "phonetic": "/d\u0292\u00e6k/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for jack."
+  },
+  {
+    "word": "jane",
+    "length": 4,
+    "meaning": "A silver Genovese coin, first used in England in the 14th century.",
+    "phonetic": "/d\u0292e\u026an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for jane."
+  },
+  {
+    "word": "jean",
+    "length": 4,
+    "meaning": "Denim.",
+    "phonetic": "/d\u0292i\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "She wore a tattered jean jacket."
+  },
+  {
+    "word": "john",
+    "length": 4,
+    "meaning": "A prostitute's client.",
+    "phonetic": "/\u02c8d\u0292\u0252n/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for john."
+  },
+  {
+    "word": "join",
+    "length": 4,
+    "meaning": "An intersection of piping or wiring; an interconnect.",
+    "phonetic": "/\u02c8d\u0292\u0254\u026an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for join."
+  },
+  {
+    "word": "jump",
+    "length": 4,
+    "meaning": "The act of jumping; a leap; a spring; a bound.",
+    "phonetic": "/d\u0292\u028cmp/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for jump."
+  },
+  {
+    "word": "jury",
+    "length": 4,
+    "meaning": "A group of individuals chosen from the general population to hear and decide a case in a court of law.",
+    "phonetic": "/\u02c8d\u0361\u0292\u028a\u0259.\u0279i/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for jury."
+  },
+  {
+    "word": "just",
+    "length": 4,
+    "meaning": "Factually right, correct; factual.",
+    "phonetic": "/d\u0361\u0292\u028cst/",
+    "partOfSpeech": "adjective",
+    "example": "It is a just assessment of the facts."
+  },
+  {
+    "word": "keen",
+    "length": 4,
+    "meaning": "To make cold, to sharpen.",
+    "phonetic": "/ki\u02d0n/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for keen."
+  },
+  {
+    "word": "keep",
+    "length": 4,
+    "meaning": "The main tower of a castle or fortress, located within the castle walls.",
+    "phonetic": "/ki\u02d0p/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for keep."
+  },
+  {
+    "word": "kent",
+    "length": 4,
+    "meaning": "To know, perceive or understand.",
+    "phonetic": "/k\u025bnt/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for kent."
+  },
+  {
+    "word": "kept",
+    "length": 4,
+    "meaning": "To continue in (a course or mode of action); not to intermit or fall from; to uphold or maintain.",
+    "phonetic": "/\u02c8k\u025bpt/",
+    "partOfSpeech": "verb",
+    "example": "to keep silence;\u2003 to keep one's word;\u2003 to keep possession"
+  },
+  {
+    "word": "kick",
+    "length": 4,
+    "meaning": "A hit or strike with the leg, foot or knee.",
+    "phonetic": "/k\u026ak/",
+    "partOfSpeech": "noun",
+    "example": "A kick to the knee."
+  },
+  {
+    "word": "kill",
+    "length": 4,
+    "meaning": "The act of killing.",
+    "phonetic": "/k\u026al/",
+    "partOfSpeech": "noun",
+    "example": "The assassin liked to make a clean kill, and thus favored small arms over explosives."
+  },
+  {
+    "word": "kind",
+    "length": 4,
+    "meaning": "A type, race or category; a group of entities that have common characteristics such that they may be grouped together.",
+    "phonetic": "/ka\u026and/",
+    "partOfSpeech": "noun",
+    "example": "This is a strange kind of tobacco."
+  },
+  {
+    "word": "king",
+    "length": 4,
+    "meaning": "A male monarch; a man who heads a monarchy. If it's an absolute monarchy, then he is the supreme ruler of his nation.",
+    "phonetic": "/k\u026a\u014b/",
+    "partOfSpeech": "noun",
+    "example": "Henry VIII was the king of England from 1509 to 1547."
+  },
+  {
+    "word": "knee",
+    "length": 4,
+    "meaning": "In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.",
+    "phonetic": "/ni\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "Penny was wearing a miniskirt, so she skinned her exposed knees when she fell."
+  },
+  {
+    "word": "knew",
+    "length": 4,
+    "meaning": "To perceive the truth or factuality of; to be certain of or that.",
+    "phonetic": "/\u02c8nju\u02d0/",
+    "partOfSpeech": "verb",
+    "example": "He knew something terrible was going to happen."
+  },
+  {
+    "word": "know",
+    "length": 4,
+    "meaning": "Knowledge; the state of knowing.",
+    "phonetic": "/n\u0259\u028a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for know."
+  },
+  {
+    "word": "lack",
+    "length": 4,
+    "meaning": "A defect or failing; moral or spiritual degeneracy.",
+    "phonetic": "/lak/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for lack."
+  },
+  {
+    "word": "lady",
+    "length": 4,
+    "meaning": "An aristocratic title for a woman; the wife of a lord and/or a woman who holds the position in her own right; a title for a peeress, the wife of a peer or knight, and the daughters and daughters-in-law of certain peers.",
+    "phonetic": "/\u02c8le\u026adi/",
+    "partOfSpeech": "noun",
+    "example": "Sir John Smith and Lady Smith."
+  },
+  {
+    "word": "laid",
+    "length": 4,
+    "meaning": "(of paper) Marked with parallel lines, as if ribbed, from wires in the mould.",
+    "phonetic": "/le\u026ad/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for laid."
+  },
+  {
+    "word": "lake",
+    "length": 4,
+    "meaning": "A small stream of running water; a channel for water; a drain.",
+    "phonetic": "/le\u026ak/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for lake."
+  },
+  {
+    "word": "land",
+    "length": 4,
+    "meaning": "The part of Earth which is not covered by oceans or other bodies of water.",
+    "phonetic": "/l\u00e6nd/",
+    "partOfSpeech": "noun",
+    "example": "Most insects live on land."
+  },
+  {
+    "word": "about",
+    "length": 5,
+    "meaning": "Moving around; astir.",
+    "phonetic": "/\u0259\u02c8b\u025b\u028at/",
+    "partOfSpeech": "adjective",
+    "example": "After my bout with Guillan-Barre Syndrome, it took me 6 months to be up and about again."
+  },
+  {
+    "word": "above",
+    "length": 5,
+    "meaning": "Heaven.",
+    "phonetic": "/\u0259\u02c8b\u028cv/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for above."
+  },
+  {
+    "word": "abuse",
+    "length": 5,
+    "meaning": "Improper treatment or usage; application to a wrong or bad purpose; an unjust, corrupt or wrongful practice or custom.",
+    "phonetic": "/\u0259\u02c8bju\u02d0s/",
+    "partOfSpeech": "noun",
+    "example": "All abuse, whether physical, verbal, psychological or sexual, is bad."
+  },
+  {
+    "word": "actor",
+    "length": 5,
+    "meaning": "A person who performs, plays a part in a theatrical play or film.",
+    "phonetic": "/\u02c8\u00e6k.t\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for actor."
+  },
+  {
+    "word": "acute",
+    "length": 5,
+    "meaning": "A person who has the acute form of a disorder, such as schizophrenia.",
+    "phonetic": "/\u0259\u02c8kju\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for acute."
+  },
+  {
+    "word": "admit",
+    "length": 5,
+    "meaning": "To allow to enter; to grant entrance (to), whether into a place, into the mind, or into consideration",
+    "phonetic": "/\u0259d\u02c8m\u026at/",
+    "partOfSpeech": "verb",
+    "example": "A ticket admits one into a playhouse."
+  },
+  {
+    "word": "adopt",
+    "length": 5,
+    "meaning": "To take by choice into relationship (a child, heir, friend, citizen, etc.)",
+    "phonetic": "/\u0259\u02c8d\u0252pt/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for adopt."
+  },
+  {
+    "word": "adult",
+    "length": 5,
+    "meaning": "A fully grown human or animal.",
+    "phonetic": "/\u0259\u02c8d\u028clt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for adult."
+  },
+  {
+    "word": "after",
+    "length": 5,
+    "meaning": "Later; second (of two); next, following, subsequent",
+    "phonetic": "/\u02c8\u00e6f.t\u0259(\u0279)/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for after."
+  },
+  {
+    "word": "again",
+    "length": 5,
+    "meaning": "Another time; once more.",
+    "phonetic": "/\u0259\u02c8\u0261e\u026an/",
+    "partOfSpeech": "adverb",
+    "example": "This is an example for again."
+  },
+  {
+    "word": "agent",
+    "length": 5,
+    "meaning": "One who exerts power, or has the power to act",
+    "phonetic": "/\u02c8e\u026a.d\u0292\u0259nt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for agent."
+  },
+  {
+    "word": "agree",
+    "length": 5,
+    "meaning": "To harmonize in opinion, statement, or action; to be in unison or concord; to be or become united or consistent; to concur.",
+    "phonetic": "/\u0259\u02c8\u0261\u0279i/",
+    "partOfSpeech": "verb",
+    "example": "all parties agree in the expediency of the law."
+  },
+  {
+    "word": "ahead",
+    "length": 5,
+    "meaning": "In or to the front; in advance; onward.",
+    "phonetic": "/\u0259\u02c8h\u025bd/",
+    "partOfSpeech": "adverb",
+    "example": "This is an example for ahead."
+  },
+  {
+    "word": "alarm",
+    "length": 5,
+    "meaning": "A summons to arms, as on the approach of an enemy.",
+    "phonetic": "/\u0259\u02c8l\u0251\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for alarm."
+  },
+  {
+    "word": "album",
+    "length": 5,
+    "meaning": "A book specially designed to keep photographs, stamps, or autographs.",
+    "phonetic": "/\u02c8\u00e6lb\u0259m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for album."
+  },
+  {
+    "word": "alert",
+    "length": 5,
+    "meaning": "An alarm.",
+    "phonetic": "/\u0259\u02c8l\u025c\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for alert."
+  },
+  {
+    "word": "alike",
+    "length": 5,
+    "meaning": "Having resemblance or similitude; similar; without difference.",
+    "phonetic": "/\u0259\u02c8la\u026ak/",
+    "partOfSpeech": "adjective",
+    "example": "The twins were alike."
+  },
+  {
+    "word": "alive",
+    "length": 5,
+    "meaning": "Having life; living; not dead",
+    "phonetic": "/\u0259\u02c8la\u026av/",
+    "partOfSpeech": "adjective",
+    "example": "As long as the plant is alive, he will continue to water it."
+  },
+  {
+    "word": "allow",
+    "length": 5,
+    "meaning": "To grant, give, admit, accord, afford, or yield; to let one have.",
+    "phonetic": "/\u0259\u02c8la\u028a/",
+    "partOfSpeech": "verb",
+    "example": "to allow a servant his liberty;\u00a0 to allow a free passage;\u00a0 to allow one day for rest"
+  },
+  {
+    "word": "alone",
+    "length": 5,
+    "meaning": "By oneself, solitary.",
+    "phonetic": "/\u0259\u02c8l\u0259\u028an/",
+    "partOfSpeech": "adjective",
+    "example": "I can't ask for help because I am alone."
+  },
+  {
+    "word": "along",
+    "length": 5,
+    "meaning": "In company; together.",
+    "phonetic": "/\u0259\u02c8l\u0251\u014b/",
+    "partOfSpeech": "adverb",
+    "example": "John played the piano and everyone sang along."
+  },
+  {
+    "word": "alter",
+    "length": 5,
+    "meaning": "To change the form or structure of.",
+    "phonetic": "/\u02c8\u0251l.t\u025a/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for alter."
+  },
+  {
+    "word": "among",
+    "length": 5,
+    "meaning": "Denotes a mingling or intermixing with distinct or separable objects. (See Usage Note at amidst.)",
+    "phonetic": "/\u0259\u02c8m\u0252\u014b/",
+    "partOfSpeech": "preposition",
+    "example": "How can you speak with authority about their customs when you have never lived among them?"
+  },
+  {
+    "word": "anger",
+    "length": 5,
+    "meaning": "A strong feeling of displeasure, hostility or antagonism towards someone or something, usually combined with an urge to harm.",
+    "phonetic": "/\u02c8\u00e6\u014b\u0261\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "You need to control your anger."
+  },
+  {
+    "word": "Angle",
+    "length": 5,
+    "meaning": "A figure formed by two rays which start from a common point (a plane angle) or by three planes that intersect (a solid angle).",
+    "phonetic": "/\u02c8\u00e6\u014b.\u0261\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "the angle between lines A and B"
+  },
+  {
+    "word": "angry",
+    "length": 5,
+    "meaning": "Displaying or feeling anger.",
+    "phonetic": "/\u02c8\u00e6\u014b.\u0261\u0279i/",
+    "partOfSpeech": "adjective",
+    "example": "An angry mob started looting the warehouse."
+  },
+  {
+    "word": "apart",
+    "length": 5,
+    "meaning": "(Used after a noun or in the predicate) Exceptional, distinct.",
+    "phonetic": "/\u0259\u02c8p\u0251\u02d0(\u0279)t/",
+    "partOfSpeech": "adjective",
+    "example": "a world apart"
+  },
+  {
+    "word": "apple",
+    "length": 5,
+    "meaning": "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+    "phonetic": "/\u02c8\u00e6p.\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for apple."
+  },
+  {
+    "word": "apply",
+    "length": 5,
+    "meaning": "To lay or place; to put (one thing to another)",
+    "phonetic": "/\u0259\u02c8pla\u026a/",
+    "partOfSpeech": "verb",
+    "example": "to apply cream to a rash"
+  },
+  {
+    "word": "arena",
+    "length": 5,
+    "meaning": "An enclosed area, often outdoor, for the presentation of sporting events (sports arena) or other spectacular events; earthen area, often oval, specifically for rodeos (North America) or circular area for bullfights (especially Hispanic America).",
+    "phonetic": "/\u0259\u02c8\u0279i\u02d0n\u0259/",
+    "partOfSpeech": "noun",
+    "example": "A large crowd filled the seats of the arena."
+  },
+  {
+    "word": "argue",
+    "length": 5,
+    "meaning": "To show grounds for concluding (that); to indicate, imply.",
+    "phonetic": "/\u02c8\u0251\u02d0.\u0261ju\u02d0/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for argue."
+  },
+  {
+    "word": "arise",
+    "length": 5,
+    "meaning": "To come up from a lower to a higher position.",
+    "phonetic": "/\u0259\u02c8\u0279a\u026az/",
+    "partOfSpeech": "verb",
+    "example": "to arise from a kneeling posture"
+  },
+  {
+    "word": "array",
+    "length": 5,
+    "meaning": "Clothing and ornamentation.",
+    "phonetic": "/\u0259\u02c8\u0279e\u026a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for array."
+  },
+  {
+    "word": "aside",
+    "length": 5,
+    "meaning": "An incidental remark made quietly so as to be heard by the person to whom it is said and not by any others in the vicinity.",
+    "phonetic": "/\u0259\u02c8sa\u026ad/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for aside."
+  },
+  {
+    "word": "asset",
+    "length": 5,
+    "meaning": "Something or someone of any value; any portion of one's property or effects so considered.",
+    "phonetic": "/\u02c8\u00e6s\u026at/",
+    "partOfSpeech": "noun",
+    "example": "These shares are a valuable asset."
+  },
+  {
+    "word": "audio",
+    "length": 5,
+    "meaning": "A sound, or a sound signal",
+    "phonetic": "/\u02c8\u0254\u02d0.di.\u0259\u028a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for audio."
+  },
+  {
+    "word": "audit",
+    "length": 5,
+    "meaning": "A judicial examination.",
+    "phonetic": "/\u0254\u02d0.d\u026at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for audit."
+  },
+  {
+    "word": "avoid",
+    "length": 5,
+    "meaning": "To try not to meet or communicate with (a person); to shun",
+    "phonetic": "/\u0259\u02c8v\u0254\u026ad/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for avoid."
+  },
+  {
+    "word": "award",
+    "length": 5,
+    "meaning": "A judgment, sentence, or final decision. Specifically: The decision of arbitrators in a case submitted.",
+    "phonetic": "/\u0259\u02c8w\u0254\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for award."
+  },
+  {
+    "word": "aware",
+    "length": 5,
+    "meaning": "Vigilant or on one's guard against danger or difficulty.",
+    "phonetic": "/\u0259\u02c8we\u02d0\u0279/",
+    "partOfSpeech": "adjective",
+    "example": "Stay aware! Don't let your guard down."
+  },
+  {
+    "word": "badly",
+    "length": 5,
+    "meaning": "Ill, unwell.",
+    "phonetic": "/\u02c8b\u00e6d.li/",
+    "partOfSpeech": "adjective",
+    "example": "He's never badly."
+  },
+  {
+    "word": "baker",
+    "length": 5,
+    "meaning": "A person who bakes and sells bread, cakes and similar items.",
+    "phonetic": "/\u02c8be\u026a.k\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for baker."
+  },
+  {
+    "word": "bases",
+    "length": 5,
+    "meaning": "Something from which other things extend; a foundation.",
+    "phonetic": "/\u02c8be\u026as\u026az/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bases."
+  },
+  {
+    "word": "basic",
+    "length": 5,
+    "meaning": "A necessary commodity, a staple requirement.",
+    "phonetic": "/\u02c8be\u026as\u026ak/",
+    "partOfSpeech": "noun",
+    "example": "Rice is a basic for many Asian villagers."
+  },
+  {
+    "word": "basis",
+    "length": 5,
+    "meaning": "A physical base or foundation.",
+    "phonetic": "/\u02c8be\u026as\u026as/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for basis."
+  },
+  {
+    "word": "beach",
+    "length": 5,
+    "meaning": "The shore of a body of water, especially when sandy or pebbly.",
+    "phonetic": "/bi\u02d0t\u0361\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for beach."
+  },
+  {
+    "word": "began",
+    "length": 5,
+    "meaning": "To start, to initiate or take the first step into something.",
+    "phonetic": "/b\u026a\u02c8\u0261\u00e6n/",
+    "partOfSpeech": "verb",
+    "example": "I began playing the piano at the age of five.\u00a0\u00a0 Now that everyone is here, we should begin the presentation."
+  },
+  {
+    "word": "begin",
+    "length": 5,
+    "meaning": "Beginning; start.",
+    "phonetic": "/bi\u02c8\u0261\u026an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for begin."
+  },
+  {
+    "word": "begun",
+    "length": 5,
+    "meaning": "To start, to initiate or take the first step into something.",
+    "phonetic": "/b\u026a\u02c8\u0261\u028cn/",
+    "partOfSpeech": "verb",
+    "example": "I began playing the piano at the age of five.\u00a0\u00a0 Now that everyone is here, we should begin the presentation."
+  },
+  {
+    "word": "being",
+    "length": 5,
+    "meaning": "A living creature.",
+    "phonetic": "/\u02c8bi\u02d0\u026a\u014b/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for being."
+  },
+  {
+    "word": "below",
+    "length": 5,
+    "meaning": "In a lower place.",
+    "phonetic": "/b\u026a\u02c8l\u0259\u028a/",
+    "partOfSpeech": "adverb",
+    "example": "This is an example for below."
+  },
+  {
+    "word": "bench",
+    "length": 5,
+    "meaning": "A long seat with or without a back, found for example in parks and schools.",
+    "phonetic": "/b\u025bnt\u0283/",
+    "partOfSpeech": "noun",
+    "example": "They sat on a park bench and tossed bread crumbs to the ducks and pigeons."
+  },
+  {
+    "word": "billy",
+    "length": 5,
+    "meaning": "A billy club.",
+    "phonetic": "/billy/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for billy."
+  },
+  {
+    "word": "birth",
+    "length": 5,
+    "meaning": "The process of childbearing; the beginning of life.",
+    "phonetic": "/b\u025c\u02d0\u03b8/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for birth."
+  },
+  {
+    "word": "black",
+    "length": 5,
+    "meaning": "The colour/color perceived in the absence of light, but also when no light is reflected, but rather absorbed.",
+    "phonetic": "/blak/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for black."
+  },
+  {
+    "word": "blame",
+    "length": 5,
+    "meaning": "Censure.",
+    "phonetic": "/ble\u026am/",
+    "partOfSpeech": "noun",
+    "example": "Blame came from all directions."
+  },
+  {
+    "word": "blind",
+    "length": 5,
+    "meaning": "A covering for a window to keep out light. The covering may be made of cloth or of narrow slats that can block light or allow it to pass.",
+    "phonetic": "/bla\u026and/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for blind."
+  },
+  {
+    "word": "block",
+    "length": 5,
+    "meaning": "A substantial, often approximately cuboid, piece of any substance.",
+    "phonetic": "/bl\u0252k/",
+    "partOfSpeech": "noun",
+    "example": "a block of ice"
+  },
+  {
+    "word": "blood",
+    "length": 5,
+    "meaning": "A member of the Los Angeles gang The Bloods.",
+    "phonetic": "/bl\u028ad/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for blood."
+  },
+  {
+    "word": "board",
+    "length": 5,
+    "meaning": "A relatively long, wide and thin piece of any material, usually wood or similar, often for use in construction or furniture-making.",
+    "phonetic": "/b\u0254\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for board."
+  },
+  {
+    "word": "boost",
+    "length": 5,
+    "meaning": "A push from behind, as to one who is endeavoring to climb.",
+    "phonetic": "/bu\u02d0st/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for boost."
+  },
+  {
+    "word": "booth",
+    "length": 5,
+    "meaning": "A small stall for the display and sale of goods.",
+    "phonetic": "/bu\u02d0\u00f0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for booth."
+  },
+  {
+    "word": "bound",
+    "length": 5,
+    "meaning": "To tie; to confine by any ligature.",
+    "phonetic": "/\u02c8ba\u028and/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for bound."
+  },
+  {
+    "word": "brain",
+    "length": 5,
+    "meaning": "The control center of the central nervous system of an animal located in the skull which is responsible for perception, cognition, attention, memory, emotion, and action.",
+    "phonetic": "/b\u0279e\u026an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for brain."
+  },
+  {
+    "word": "brand",
+    "length": 5,
+    "meaning": "A conflagration; a flame.",
+    "phonetic": "/b\u0279and/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for brand."
+  },
+  {
+    "word": "bread",
+    "length": 5,
+    "meaning": "A foodstuff made by baking dough made from cereals.",
+    "phonetic": "/b\u0279e\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for bread."
+  },
+  {
+    "word": "break",
+    "length": 5,
+    "meaning": "An instance of breaking something into two or more pieces.",
+    "phonetic": "/b\u0279e\u026ak/",
+    "partOfSpeech": "noun",
+    "example": "The femur has a clean break and so should heal easily."
+  },
+  {
+    "word": "breed",
+    "length": 5,
+    "meaning": "All animals or plants of the same species or subspecies.",
+    "phonetic": "/b\u0279i\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "a breed of animal"
+  },
+  {
+    "word": "brief",
+    "length": 5,
+    "meaning": "A writ summoning one to answer to any action.",
+    "phonetic": "/b\u0279i\u02d0f/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for brief."
+  },
+  {
+    "word": "bring",
+    "length": 5,
+    "meaning": "(ditransitive) To transport toward somebody/somewhere.",
+    "phonetic": "/\u02c8b\u0279\u026a\u014b/",
+    "partOfSpeech": "verb",
+    "example": "Waiter, please bring me a single malt whiskey."
+  },
+  {
+    "word": "broad",
+    "length": 5,
+    "meaning": "A shallow lake, one of a number of bodies of water in eastern Norfolk and Suffolk.",
+    "phonetic": "/b\u0279\u0251d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for broad."
+  },
+  {
+    "word": "broke",
+    "length": 5,
+    "meaning": "To separate into two or more pieces, to fracture or crack, by a process that cannot easily be reversed for reassembly.",
+    "phonetic": "/b\u0279\u0259\u028ak/",
+    "partOfSpeech": "verb",
+    "example": "If the vase falls to the floor, it might break."
+  },
+  {
+    "word": "brown",
+    "length": 5,
+    "meaning": "A colour like that of chocolate or coffee.",
+    "phonetic": "/b\u0279a\u028an/",
+    "partOfSpeech": "noun",
+    "example": "The browns and greens in this painting give it a nice woodsy feel."
+  },
+  {
+    "word": "build",
+    "length": 5,
+    "meaning": "The physique of a human body; constitution or structure of a human body.",
+    "phonetic": "/b\u026ald/",
+    "partOfSpeech": "noun",
+    "example": "Rugby players are of sturdy build."
+  },
+  {
+    "word": "built",
+    "length": 5,
+    "meaning": "To form (something) by combining materials or parts.",
+    "phonetic": "/\u02c8b\u026alt/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for built."
+  },
+  {
+    "word": "buyer",
+    "length": 5,
+    "meaning": "A person who makes one or more purchases.",
+    "phonetic": "/\u02c8ba\u026a.\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "Every person who steps through the door is a potential buyer, so acknowledge their presence."
+  },
+  {
+    "word": "cable",
+    "length": 5,
+    "meaning": "(material) A long object used to make a physical connection.",
+    "phonetic": "/ke\u026a.bl/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cable."
+  },
+  {
+    "word": "calif",
+    "length": 5,
+    "meaning": "The political leader of the Muslim world, successor of Muhammad's political authority, not religious or spiritual.",
+    "phonetic": "/calif/",
+    "partOfSpeech": "noun",
+    "example": "The Abbasid caliphs patronized art and science beside religious developments ushering in the Islamic Golden Age when their capital Baghdad began to flourish as a center of knowledge, culture and trade."
+  },
+  {
+    "word": "carry",
+    "length": 5,
+    "meaning": "A manner of transporting or lifting something; the grip or position in which something is carried.",
+    "phonetic": "/\u02c8k\u00e6.\u0279i/",
+    "partOfSpeech": "noun",
+    "example": "Adjust your carry from time to time so that you don't tire too quickly."
+  },
+  {
+    "word": "catch",
+    "length": 5,
+    "meaning": "The act of seizing or capturing.",
+    "phonetic": "/k\u00e6t\u0361\u0283/",
+    "partOfSpeech": "noun",
+    "example": "The catch of the perpetrator was the product of a year of police work."
+  },
+  {
+    "word": "cause",
+    "length": 5,
+    "meaning": "(often with of, typically of adverse results) The source of, or reason for, an event or action; that which produces or effects a result.",
+    "phonetic": "/k\u0254\u02d0z/",
+    "partOfSpeech": "noun",
+    "example": "They identified a burst pipe as the cause of the flooding."
+  },
+  {
+    "word": "chain",
+    "length": 5,
+    "meaning": "A series of interconnected rings or links usually made of metal.",
+    "phonetic": "/\u02c8t\u0361\u0283e\u026an/",
+    "partOfSpeech": "noun",
+    "example": "He wore a gold chain around the neck."
+  },
+  {
+    "word": "chair",
+    "length": 5,
+    "meaning": "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+    "phonetic": "/t\u0361\u0283\u025b\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "All I need to weather a snowstorm is hot coffee, a warm fire, a good book and a comfortable chair."
+  },
+  {
+    "word": "chart",
+    "length": 5,
+    "meaning": "A map.",
+    "phonetic": "/t\u0283\u0251\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for chart."
+  },
+  {
+    "word": "chase",
+    "length": 5,
+    "meaning": "The act of one who chases another; a pursuit.",
+    "phonetic": "/t\u0283e\u026as/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for chase."
+  },
+  {
+    "word": "cheap",
+    "length": 5,
+    "meaning": "Trade; traffic; chaffer; chaffering.",
+    "phonetic": "/t\u0361\u0283i\u02d0p/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cheap."
+  },
+  {
+    "word": "check",
+    "length": 5,
+    "meaning": "A situation in which the king is directly threatened by an opposing piece.",
+    "phonetic": "/t\u0361\u0283\u025bk/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for check."
+  },
+  {
+    "word": "chest",
+    "length": 5,
+    "meaning": "A box, now usually a large strong box with a secure convex lid.",
+    "phonetic": "/t\u0361\u0283\u025bst/",
+    "partOfSpeech": "noun",
+    "example": "The clothes are kept in a chest."
+  },
+  {
+    "word": "chief",
+    "length": 5,
+    "meaning": "A leader or head of a group of people, organisation, etc.",
+    "phonetic": "/t\u0283i\u02d0f/",
+    "partOfSpeech": "noun",
+    "example": "All firefighters report to the fire chief."
+  },
+  {
+    "word": "child",
+    "length": 5,
+    "meaning": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority)",
+    "phonetic": "/t\u0361\u0283a\u026ald/",
+    "partOfSpeech": "noun",
+    "example": "Go easy on him: he is but a child."
+  },
+  {
+    "word": "china",
+    "length": 5,
+    "meaning": "The plant Smilax china, a liana of much of eastern Asia.",
+    "phonetic": "/t\u0283\u028c\u026an\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for china."
+  },
+  {
+    "word": "chose",
+    "length": 5,
+    "meaning": "To pick; to make the choice of; to select.",
+    "phonetic": "/t\u0283\u0259\u028az/",
+    "partOfSpeech": "verb",
+    "example": "I chose a nice ripe apple from the fruit bowl."
+  },
+  {
+    "word": "civil",
+    "length": 5,
+    "meaning": "Having to do with people and government office as opposed to the military or religion.",
+    "phonetic": "/\u02c8s\u026av.\u0259l/",
+    "partOfSpeech": "adjective",
+    "example": "She went into civil service because she wanted to help the people."
+  },
+  {
+    "word": "claim",
+    "length": 5,
+    "meaning": "A demand of ownership made for something.",
+    "phonetic": "/kle\u026am/",
+    "partOfSpeech": "noun",
+    "example": "a claim of ownership"
+  },
+  {
+    "word": "class",
+    "length": 5,
+    "meaning": "A group, collection, category or set sharing characteristics or attributes.",
+    "phonetic": "/klas/",
+    "partOfSpeech": "noun",
+    "example": "Often used to imply membership of a large class."
+  },
+  {
+    "word": "clean",
+    "length": 5,
+    "meaning": "Removal of dirt.",
+    "phonetic": "/kle\u02d0n/",
+    "partOfSpeech": "noun",
+    "example": "This place needs a clean."
+  },
+  {
+    "word": "clear",
+    "length": 5,
+    "meaning": "Full extent; distance between extreme limits; especially; the distance between the nearest surfaces of two bodies, or the space between walls.",
+    "phonetic": "/kl\u026a\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "a room ten feet square in the clear"
+  },
+  {
+    "word": "click",
+    "length": 5,
+    "meaning": "A brief, sharp, not particularly loud, relatively high-pitched sound produced by the impact of something small and hard against something hard, such as by the operation of a switch, a lock or a latch, or a finger pressed against the thumb and then released to strike the hand.",
+    "phonetic": "/kl\u026ak/",
+    "partOfSpeech": "noun",
+    "example": "I turned the key, the lock gave a click and the door opened;\u00a0 a click of one\u2019s fingers"
+  },
+  {
+    "word": "clock",
+    "length": 5,
+    "meaning": "An instrument used to measure or keep track of time; a non-portable timepiece.",
+    "phonetic": "/kl\u0252k/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for clock."
+  },
+  {
+    "word": "close",
+    "length": 5,
+    "meaning": "An end or conclusion.",
+    "phonetic": "/kl\u0259\u028az/",
+    "partOfSpeech": "noun",
+    "example": "We owe them our thanks for bringing the project to a successful close."
+  },
+  {
+    "word": "coach",
+    "length": 5,
+    "meaning": "A wheeled vehicle, generally drawn by horse power.",
+    "phonetic": "/k\u0259\u028at\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for coach."
+  },
+  {
+    "word": "coast",
+    "length": 5,
+    "meaning": "The edge of the land where it meets an ocean, sea, gulf, bay, or large lake.",
+    "phonetic": "/k\u0259\u028ast/",
+    "partOfSpeech": "noun",
+    "example": "The rocky coast of Maine has few beaches."
+  },
+  {
+    "word": "could",
+    "length": 5,
+    "meaning": "(auxiliary verb, defective) To know how to; to be able to.",
+    "phonetic": "/k\u028ad/",
+    "partOfSpeech": "verb",
+    "example": "She can speak English, French, and German.\u00a0\u00a0 I can play football.\u00a0\u00a0 Can you remember your fifth birthday?"
+  },
+  {
+    "word": "count",
+    "length": 5,
+    "meaning": "The act of counting or tallying a quantity.",
+    "phonetic": "/ka\u028ant/",
+    "partOfSpeech": "noun",
+    "example": "Give the chairs a quick count to check if we have enough."
+  },
+  {
+    "word": "court",
+    "length": 5,
+    "meaning": "An enclosed space; a courtyard; an uncovered area shut in by the walls of a building, or by different buildings; also, a space opening from a street and nearly surrounded by houses; a blind alley.",
+    "phonetic": "/k\u0254\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "The girls were playing in the court."
+  },
+  {
+    "word": "cover",
+    "length": 5,
+    "meaning": "A lid.",
+    "phonetic": "/\u02c8k\u028cv\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for cover."
+  },
+  {
+    "word": "craft",
+    "length": 5,
+    "meaning": "Strength; power; might; force .",
+    "phonetic": "/k\u0279\u0251\u02d0ft/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for craft."
+  },
+  {
+    "word": "crash",
+    "length": 5,
+    "meaning": "A sudden, intense, loud sound, as made for example by cymbals.",
+    "phonetic": "/k\u0279\u00e6\u0283/",
+    "partOfSpeech": "noun",
+    "example": "After the lightning came the crash of thunder."
+  },
+  {
+    "word": "cream",
+    "length": 5,
+    "meaning": "The butterfat/milkfat part of milk which rises to the top; this part when separated from the remainder.",
+    "phonetic": "/k\u0279i\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "Take 100 ml of cream and 50 grams of sugar\u2026"
+  },
+  {
+    "word": "crime",
+    "length": 5,
+    "meaning": "A specific act committed in violation of the law.",
+    "phonetic": "/k\u0279a\u026am/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for crime."
+  },
+  {
+    "word": "cross",
+    "length": 5,
+    "meaning": "A geometrical figure consisting of two straight lines or bars intersecting each other such that at least one of them is bisected by the other.",
+    "phonetic": "/k\u0279\u0251s/",
+    "partOfSpeech": "noun",
+    "example": "Put a cross for a wrong answer and a tick for a right one."
+  },
+  {
+    "word": "crowd",
+    "length": 5,
+    "meaning": "A group of people congregated or collected into a close body without order.",
+    "phonetic": "/k\u0279a\u028ad/",
+    "partOfSpeech": "noun",
+    "example": "After the movie let out, a crowd of people pushed through the exit doors."
+  },
+  {
+    "word": "crown",
+    "length": 5,
+    "meaning": "A royal, imperial or princely headdress; a diadem.",
+    "phonetic": "/k\u0279a\u028an/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for crown."
+  },
+  {
+    "word": "curve",
+    "length": 5,
+    "meaning": "A gentle bend, such as in a road.",
+    "phonetic": "/k\u025c\u02d0v/",
+    "partOfSpeech": "noun",
+    "example": "You should slow down when approaching a curve."
+  },
+  {
+    "word": "cycle",
+    "length": 5,
+    "meaning": "An interval of space or time in which one set of events or phenomena is completed.",
+    "phonetic": "/\u02c8sa\u026ak\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "the cycle of the seasons, or of the year"
+  },
+  {
+    "word": "daily",
+    "length": 5,
+    "meaning": "Something that is produced, consumed, used, or done every day.",
+    "phonetic": "/\u02c8de\u026ali/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for daily."
+  },
+  {
+    "word": "dance",
+    "length": 5,
+    "meaning": "A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction.",
+    "phonetic": "[d\u00e6\u02d0ns]",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dance."
+  },
+  {
+    "word": "dated",
+    "length": 5,
+    "meaning": "To note the time or place of writing or executing; to express in an instrument the time of its execution.",
+    "phonetic": "/\u02c8de\u026at\u026ad/",
+    "partOfSpeech": "verb",
+    "example": "to date a letter, a bond, a deed, or a charter"
+  },
+  {
+    "word": "dealt",
+    "length": 5,
+    "meaning": "To distribute among a number of recipients, to give out as one\u2019s portion or share.",
+    "phonetic": "/\u02c8d\u025blt/",
+    "partOfSpeech": "verb",
+    "example": "The fighting is over; now we deal out the spoils of victory."
+  },
+  {
+    "word": "death",
+    "length": 5,
+    "meaning": "The cessation of life and all associated processes; the end of an organism's existence as an entity independent from its environment and its return to an inert, nonliving state.",
+    "phonetic": "/di\u02d0\u03b8/",
+    "partOfSpeech": "noun",
+    "example": "The death of my grandmother saddened the whole family."
+  },
+  {
+    "word": "debut",
+    "length": 5,
+    "meaning": "A performer's first performance to the public, in sport, the arts or some other area.",
+    "phonetic": "/d\u0259\u02c8b\u0289\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for debut."
+  },
+  {
+    "word": "delay",
+    "length": 5,
+    "meaning": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
+    "phonetic": "/d\u026a\u02c8le\u026a/",
+    "partOfSpeech": "noun",
+    "example": "the delay before the echo of a sound"
+  },
+  {
+    "word": "depth",
+    "length": 5,
+    "meaning": "The vertical distance below a surface; the degree to which something is deep",
+    "phonetic": "/d\u025bp\u03b8/",
+    "partOfSpeech": "noun",
+    "example": "Measure the depth of the water in this part of the bay."
+  },
+  {
+    "word": "doing",
+    "length": 5,
+    "meaning": "(auxiliary) A syntactic marker.",
+    "phonetic": "/\u02c8du\u02d0\u026a\u014b/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for doing."
+  },
+  {
+    "word": "doubt",
+    "length": 5,
+    "meaning": "Disbelief or uncertainty (about something); a particular instance of such disbelief or uncertainty.",
+    "phonetic": "/d\u028c\u028at/",
+    "partOfSpeech": "noun",
+    "example": "I have doubts about how to convert this code to JavaScript."
+  },
+  {
+    "word": "dozen",
+    "length": 5,
+    "meaning": "A set of twelve.",
+    "phonetic": "/\u02c8d\u028cz\u0259n/",
+    "partOfSpeech": "noun",
+    "example": "Can I have a dozen eggs, please?"
+  },
+  {
+    "word": "draft",
+    "length": 5,
+    "meaning": "A current of air, usually coming into a room or vehicle.",
+    "phonetic": "/d\u0279\u00e6ft/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for draft."
+  },
+  {
+    "word": "drama",
+    "length": 5,
+    "meaning": "A composition, normally in prose, telling a story and intended to be represented by actors impersonating the characters and speaking the dialogue",
+    "phonetic": "/\u02c8d\u0279\u00e6m\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for drama."
+  },
+  {
+    "word": "drawn",
+    "length": 5,
+    "meaning": "To move or develop something.",
+    "phonetic": "[d\u0279\u0254\u02d0n]",
+    "partOfSpeech": "verb",
+    "example": "This is an example for drawn."
+  },
+  {
+    "word": "dream",
+    "length": 5,
+    "meaning": "Imaginary events seen in the mind while sleeping.",
+    "phonetic": "/d\u0279i\u02d0m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for dream."
+  },
+  {
+    "word": "dress",
+    "length": 5,
+    "meaning": "An item of clothing (usually worn by a woman or young girl) which both covers the upper part of the body and includes skirts below the waist.",
+    "phonetic": "/d\u0279\u025bs/",
+    "partOfSpeech": "noun",
+    "example": "Amy and Mary looked very pretty in their dresses."
+  },
+  {
+    "word": "drill",
+    "length": 5,
+    "meaning": "A tool used to remove material so as to create a hole, typically by plunging a rotating cutting bit into a stationary workpiece.",
+    "phonetic": "/d\u0279\u026al/",
+    "partOfSpeech": "noun",
+    "example": "Wear safety glasses when operating an electric drill."
+  },
+  {
+    "word": "drink",
+    "length": 5,
+    "meaning": "To consume (a liquid) through the mouth.",
+    "phonetic": "/d\u0279\u026a\u014bk/",
+    "partOfSpeech": "verb",
+    "example": "He drank the water I gave him."
+  },
+  {
+    "word": "drive",
+    "length": 5,
+    "meaning": "Motivation to do or achieve something; ability coupled with ambition.",
+    "phonetic": "/d\u0279a\u026av/",
+    "partOfSpeech": "noun",
+    "example": "Crassus had wealth and wit, but Pompey had drive and Caesar as much again."
+  },
+  {
+    "word": "drove",
+    "length": 5,
+    "meaning": "A number of cattle driven to market or new pastures.",
+    "phonetic": "/d\u0279\u0259\u028av/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for drove."
+  },
+  {
+    "word": "dying",
+    "length": 5,
+    "meaning": "To stop living; to become dead; to undergo death.",
+    "phonetic": "/\u02c8da\u026a.\u026a\u014b/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for dying."
+  },
+  {
+    "word": "eager",
+    "length": 5,
+    "meaning": "Sharp; sour; acid.",
+    "phonetic": "/\u02c8i\u02d0\u0261\u0259/",
+    "partOfSpeech": "adjective",
+    "example": "This is an example for eager."
+  },
+  {
+    "word": "early",
+    "length": 5,
+    "meaning": "A shift (scheduled work period) that takes place early in the day.",
+    "phonetic": "/\u02c8\u025c\u02d0.li/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for early."
+  },
+  {
+    "word": "earth",
+    "length": 5,
+    "meaning": "The third planet of the Solar System; the world upon which humans live.",
+    "phonetic": "/\u025c\u02d0\u03b8/",
+    "partOfSpeech": "proper noun",
+    "example": "This is an example for earth."
+  },
+  {
+    "word": "eight",
+    "length": 5,
+    "meaning": "The digit/figure 8.",
+    "phonetic": "/e\u026at/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for eight."
+  },
+  {
+    "word": "elite",
+    "length": 5,
+    "meaning": "A special group or social class of people which have a superior intellectual, social or economic status as, the elite of society.",
+    "phonetic": "/e\u026a\u02c8li\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for elite."
+  },
+  {
+    "word": "empty",
+    "length": 5,
+    "meaning": "(usually plural) A container, especially a bottle, whose contents have been used up, leaving it empty.",
+    "phonetic": "/\u02c8\u025bmpti/",
+    "partOfSpeech": "noun",
+    "example": "Put the empties out to be recycled."
+  },
+  {
+    "word": "enemy",
+    "length": 5,
+    "meaning": "Someone who is hostile to, feels hatred towards, opposes the interests of, or intends injury to someone else.",
+    "phonetic": "/\u02c8\u025bn\u0259mi/",
+    "partOfSpeech": "noun",
+    "example": "Crush the enemy!"
+  },
+  {
+    "word": "enjoy",
+    "length": 5,
+    "meaning": "To receive pleasure or satisfaction from something",
+    "phonetic": "/\u0259n\u02c8d\u0361\u0292\u0254\u026a/",
+    "partOfSpeech": "verb",
+    "example": "Enjoy your holidays!\u00a0\u00a0 I enjoy dancing."
+  },
+  {
+    "word": "enter",
+    "length": 5,
+    "meaning": "The \"Enter\" key on a computer keyboard.",
+    "phonetic": "/\u02c8\u025bnt\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for enter."
+  },
+  {
+    "word": "entry",
+    "length": 5,
+    "meaning": "The act of entering.",
+    "phonetic": "/\u02c8\u025bnt\u0279i/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for entry."
+  },
+  {
+    "word": "equal",
+    "length": 5,
+    "meaning": "A person or thing of equal status to others.",
+    "phonetic": "/\u02c8i\u02d0kw\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "This beer has no equal."
+  },
+  {
+    "word": "error",
+    "length": 5,
+    "meaning": "The state, quality, or condition of being wrong.",
+    "phonetic": "/\u02c8\u025b\u0279\u0259(\u0279)/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for error."
+  },
+  {
+    "word": "event",
+    "length": 5,
+    "meaning": "An occurrence; something that happens.",
+    "phonetic": "/\u0259\u02c8v\u025bnt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for event."
+  },
+  {
+    "word": "every",
+    "length": 5,
+    "meaning": "A common 5-letter word.",
+    "phonetic": "/every/",
+    "partOfSpeech": "noun",
+    "example": "The word is every."
+  },
+  {
+    "word": "exact",
+    "length": 5,
+    "meaning": "To demand and enforce the payment or performance of, sometimes in a forcible or imperious way.",
+    "phonetic": "/\u026a\u0261\u02c8z\u00e6kt/",
+    "partOfSpeech": "verb",
+    "example": "to exact tribute, fees, or obedience from someone"
+  },
+  {
+    "word": "exist",
+    "length": 5,
+    "meaning": "(stative) to be; have existence; have being or reality",
+    "phonetic": "/\u026a\u0261\u02c8z\u026ast/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for exist."
+  },
+  {
+    "word": "extra",
+    "length": 5,
+    "meaning": "Something additional, such as an item above and beyond the ordinary school curriculum, or added to the usual charge on a bill.",
+    "phonetic": "/\u02c8\u025bkst\u0279\u0259/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for extra."
+  },
+  {
+    "word": "faith",
+    "length": 5,
+    "meaning": "A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence.",
+    "phonetic": "/fe\u026a\u03b8/",
+    "partOfSpeech": "noun",
+    "example": "I have faith in the goodness of my fellow man."
+  },
+  {
+    "word": "false",
+    "length": 5,
+    "meaning": "One of two options on a true-or-false test.",
+    "phonetic": "/f\u0252ls/",
+    "partOfSpeech": "noun",
+    "example": "The student received a failing grade for circling every true and false on her quiz."
+  },
+  {
+    "word": "fault",
+    "length": 5,
+    "meaning": "A defect; something that detracts from perfection.",
+    "phonetic": "/f\u0252lt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fault."
+  },
+  {
+    "word": "fiber",
+    "length": 5,
+    "meaning": "A single elongated piece of a given material, roughly round in cross-section, often twisted with other fibers to form thread.",
+    "phonetic": "/\u02c8fa\u026a.b\u0259/",
+    "partOfSpeech": "noun",
+    "example": "The microscope showed a single blue fiber stuck to the sole of the shoe."
+  },
+  {
+    "word": "field",
+    "length": 5,
+    "meaning": "A land area free of woodland, cities, and towns; open country.",
+    "phonetic": "/fi\u02d0ld/",
+    "partOfSpeech": "noun",
+    "example": "There are several species of wild flowers growing in this field."
+  },
+  {
+    "word": "fifth",
+    "length": 5,
+    "meaning": "The person or thing in the fifth position.",
+    "phonetic": "/f\u026aft/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fifth."
+  },
+  {
+    "word": "fifty",
+    "length": 5,
+    "meaning": "A banknote or coin with a denomination of 50.",
+    "phonetic": "/\u02c8f\u026afti/",
+    "partOfSpeech": "noun",
+    "example": "Do you want small bills or are fifties OK?"
+  },
+  {
+    "word": "fight",
+    "length": 5,
+    "meaning": "To contend in physical conflict, either singly or in war, battle etc.",
+    "phonetic": "[f\u028c\u026at]",
+    "partOfSpeech": "verb",
+    "example": "A wounded animal will fight like a maniac, relentless, savage and murderous."
+  },
+  {
+    "word": "final",
+    "length": 5,
+    "meaning": "A final examination; a test or examination given at the end of a term or class; the test that concludes a class.",
+    "phonetic": "/\u02c8fa\u026a.n\u0259l/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for final."
+  },
+  {
+    "word": "first",
+    "length": 5,
+    "meaning": "The person or thing in the first position.",
+    "phonetic": "/f\u026arst/",
+    "partOfSpeech": "noun",
+    "example": "He was the first to complete the course."
+  },
+  {
+    "word": "fixed",
+    "length": 5,
+    "meaning": "To pierce; now generally replaced by transfix.",
+    "phonetic": "/f\u026akst/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for fixed."
+  },
+  {
+    "word": "flash",
+    "length": 5,
+    "meaning": "A device that produces a short flash of light to help illuminate a scene, mostly for night-time or indoors photography.",
+    "phonetic": "/fl\u00e6\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for flash."
+  },
+  {
+    "word": "fleet",
+    "length": 5,
+    "meaning": "A group of vessels or vehicles.",
+    "phonetic": "/fli\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fleet."
+  },
+  {
+    "word": "floor",
+    "length": 5,
+    "meaning": "The interior bottom or surface of a house or building; the supporting surface of a room.",
+    "phonetic": "/fl\u0254\u02d0/",
+    "partOfSpeech": "noun",
+    "example": "The room has a wooden floor."
+  },
+  {
+    "word": "fluid",
+    "length": 5,
+    "meaning": "Any substance which can flow with relative ease, tends to assume the shape of its container, and obeys Bernoulli's principle; a liquid, gas or plasma.",
+    "phonetic": "/\u02c8flu\u02d0\u026ad/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fluid."
+  },
+  {
+    "word": "focus",
+    "length": 5,
+    "meaning": "A point at which reflected or refracted rays of light converge.",
+    "phonetic": "/\u02c8f\u0259\u028a.k\u0259s/",
+    "partOfSpeech": "noun",
+    "example": "The heat of sunlight at the focus of a magnifying glass can easily set dry leaves on fire."
+  },
+  {
+    "word": "force",
+    "length": 5,
+    "meaning": "Strength or energy of body or mind; active power; vigour; might; capacity of exercising an influence or producing an effect.",
+    "phonetic": "/f\u0254\u02d0s/",
+    "partOfSpeech": "noun",
+    "example": "the force of an appeal, an argument, or a contract"
+  },
+  {
+    "word": "forth",
+    "length": 5,
+    "meaning": "Forward in time, place or degree.",
+    "phonetic": "/f\u0254\u02d0\u03b8/",
+    "partOfSpeech": "adverb",
+    "example": "This is an example for forth."
+  },
+  {
+    "word": "forty",
+    "length": 5,
+    "meaning": "A bottle of beer containing forty fluid ounces.",
+    "phonetic": "/\u02c8f\u0254\u0279ti/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for forty."
+  },
+  {
+    "word": "forum",
+    "length": 5,
+    "meaning": "A place for discussion.",
+    "phonetic": "/\u02c8f\u0254\u02d0\u0279\u0259m/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for forum."
+  },
+  {
+    "word": "found",
+    "length": 5,
+    "meaning": "To encounter or discover by accident; to happen upon.",
+    "phonetic": "/fa\u028and/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for found."
+  },
+  {
+    "word": "frame",
+    "length": 5,
+    "meaning": "The structural elements of a building or other constructed object.",
+    "phonetic": "/f\u0279e\u026am/",
+    "partOfSpeech": "noun",
+    "example": "Now that the frame is complete, we can start on the walls."
+  },
+  {
+    "word": "frank",
+    "length": 5,
+    "meaning": "Free postage, a right exercised by governments (usually with definite article).",
+    "phonetic": "/f\u0279\u00e6\u014bk/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for frank."
+  },
+  {
+    "word": "fraud",
+    "length": 5,
+    "meaning": "The crime of stealing or otherwise illegally obtaining money by use of deception tactics.",
+    "phonetic": "/f\u0279\u0254\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fraud."
+  },
+  {
+    "word": "fresh",
+    "length": 5,
+    "meaning": "A rush of water, along a river or onto the land; a flood.",
+    "phonetic": "/f\u0279\u025b\u0283/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fresh."
+  },
+  {
+    "word": "front",
+    "length": 5,
+    "meaning": "The foremost side of something or the end that faces the direction it normally moves.",
+    "phonetic": "/f\u0279\u028cnt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for front."
+  },
+  {
+    "word": "fruit",
+    "length": 5,
+    "meaning": "(often in the plural) In general, a product of plant growth useful to man or animals.",
+    "phonetic": "/f\u0279u\u02d0t/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for fruit."
+  },
+  {
+    "word": "fully",
+    "length": 5,
+    "meaning": "In a full manner; without lack or defect.",
+    "phonetic": "/\u02c8f\u028ali/",
+    "partOfSpeech": "adverb",
+    "example": "He fully met his responsibilities."
+  },
+  {
+    "word": "funny",
+    "length": 5,
+    "meaning": "A joke.",
+    "phonetic": "/\u02c8f\u028an\u026a/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for funny."
+  },
+  {
+    "word": "giant",
+    "length": 5,
+    "meaning": "A mythical human of very great size.",
+    "phonetic": "/\u02c8d\u0292a\u026a.\u0259nt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for giant."
+  },
+  {
+    "word": "given",
+    "length": 5,
+    "meaning": "(ditransitive) To move, shift, provide something abstract or concrete to someone or something or somewhere.",
+    "phonetic": "/\u02c8\u0261\u026a.v\u0259n/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for given."
+  },
+  {
+    "word": "glass",
+    "length": 5,
+    "meaning": "To apply fibreglass to.",
+    "phonetic": "/\u0261l\u0251\u02d0s/",
+    "partOfSpeech": "verb",
+    "example": "to fibreglass the hull of a fishing-boat"
+  },
+  {
+    "word": "globe",
+    "length": 5,
+    "meaning": "Any spherical (or nearly spherical) object.",
+    "phonetic": "/\u0261lo\u02d0b/",
+    "partOfSpeech": "noun",
+    "example": "the globe of the eye; the globe of a lamp"
+  },
+  {
+    "word": "going",
+    "length": 5,
+    "meaning": "To move:",
+    "phonetic": "/\u02c8\u0261\u0259\u028a\u026a\u014b/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for going."
+  },
+  {
+    "word": "grace",
+    "length": 5,
+    "meaning": "Charming, pleasing qualities.",
+    "phonetic": "/\u0261\u0279e\u026as/",
+    "partOfSpeech": "noun",
+    "example": "The Princess brought grace to an otherwise dull and boring party."
+  },
+  {
+    "word": "grade",
+    "length": 5,
+    "meaning": "A rating.",
+    "phonetic": "/\u0261\u0279e\u026ad/",
+    "partOfSpeech": "noun",
+    "example": "I gave him a good grade for effort."
+  },
+  {
+    "word": "grand",
+    "length": 5,
+    "meaning": "(plural \"grand\") A thousand of some unit of currency, such as dollars or pounds. (Compare G.)",
+    "phonetic": "/\u0261\u0279\u00e6nd/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for grand."
+  },
+  {
+    "word": "grant",
+    "length": 5,
+    "meaning": "The act of granting; a bestowing or conferring; concession; allowance; permission.",
+    "phonetic": "/\u0261\u0279\u0251\u02d0nt/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for grant."
+  },
+  {
+    "word": "grass",
+    "length": 5,
+    "meaning": "Any plant of the family Poaceae, characterized by leaves that arise from nodes in the stem and leaf bases that wrap around the stem, especially those grown as ground cover rather than for grain.",
+    "phonetic": "[\u0261\u0279\u0320\u00e4\u02d0s]",
+    "partOfSpeech": "noun",
+    "example": "This is an example for grass."
+  },
+  {
+    "word": "great",
+    "length": 5,
+    "meaning": "A person of major significance, accomplishment or acclaim.",
+    "phonetic": "/\u0261\u0279e\u026at/",
+    "partOfSpeech": "noun",
+    "example": "Newton and Einstein are two of the greats of the history of science."
+  },
+  {
+    "word": "green",
+    "length": 5,
+    "meaning": "Having green as its color.",
+    "phonetic": "/\u0261\u0279i\u02d0n/",
+    "partOfSpeech": "adjective",
+    "example": "The former flag of Libya is fully green."
+  },
+  {
+    "word": "gross",
+    "length": 5,
+    "meaning": "Twelve dozen = 144.",
+    "phonetic": "/\u0261\u0279\u0259\u028as/",
+    "partOfSpeech": "noun",
+    "example": "This is an example for gross."
+  },
+  {
+    "word": "group",
+    "length": 5,
+    "meaning": "A number of things or persons being in some relation to one another.",
+    "phonetic": "/\u0261\u0279u\u02d0p/",
+    "partOfSpeech": "noun",
+    "example": "A group of people gathered in front of the Parliament to demonstrate against the Prime Minister's proposals."
+  },
+  {
+    "word": "grown",
+    "length": 5,
+    "meaning": "To become larger, to increase in magnitude.",
+    "phonetic": "/\u0261\u0279\u0259\u028an/",
+    "partOfSpeech": "verb",
+    "example": "Children grow quickly."
+  },
+  {
+    "word": "guard",
+    "length": 5,
+    "meaning": "A person who, or thing that, protects or watches over something.",
+    "phonetic": "/\u0261\u0251\u02d0d/",
+    "partOfSpeech": "noun",
+    "example": "The prison guard unlocked the door of the cell.\u00a0\u00a0 After completing the repairs, he replaced the sump guard."
+  },
+  {
+    "word": "guess",
+    "length": 5,
+    "meaning": "To reach a partly (or totally) unqualified conclusion.",
+    "phonetic": "/\u0261\u025bs/",
+    "partOfSpeech": "verb",
+    "example": "This is an example for guess."
+  },
+  {
+    "word": "guest",
+    "length": 5,
+    "meaning": "A recipient of hospitality, specifically someone staying by invitation at the house of another.",
+    "phonetic": "/\u0261\u025bst/",
+    "partOfSpeech": "noun",
+    "example": "The guests were let in by the butler."
+  }
+]

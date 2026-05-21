@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <!-- Book Base -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M10,15c0,-2.2 1.8,-4 4,-4h36c2.2,0 4,1.8 4,4v36c0,2.2 -1.8,4 -4,4H14c-2.2,0 -4,-1.8 -4,-4V15z" />
+        <!-- Inner Pages Lines -->
+        <path
+            android:fillColor="#E0E0E0"
+            android:pathData="M18,22h28v4h-28zM18,30h28v4h-28zM18,38h18v4h-18z" />
+        <!-- The Spark -->
+        <path
+            android:fillColor="#FFD93D"
+            android:pathData="M32,2c0,0 8,12 8,18c0,4.4 -3.6,8 -8,8s-8,-3.6 -8,-8c0,-6 8,-18 8,-18z" />
+        <path
+            android:fillColor="#FF922B"
+            android:pathData="M32,10c0,0 4,6 4,9c0,2.2 -1.8,4 -4,4s-4,-1.8 -4,-4c0,-3 4,-9 4,-9z" />
+    </group>
+</vector>
